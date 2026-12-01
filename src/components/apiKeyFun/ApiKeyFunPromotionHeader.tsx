@@ -10,7 +10,7 @@ export function ApiKeyFunPromotionHeader({ onOpen }: { onOpen: (url: string) => 
     <header className="apikey-fun-header-brand">
       <div className="apikey-fun-brand-main">
         <span className="apikey-fun-brand-logo" aria-hidden="true">
-          <Sparkles size={22} />
+          <Sparkles size={26} />
         </span>
         <div className="apikey-fun-brand-text">
           <div className="apikey-fun-eyebrow-container">

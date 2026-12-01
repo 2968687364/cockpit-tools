@@ -105,11 +105,16 @@ html[data-theme="dark"] .apikey-fun-page {
 }
 
 .apikey-fun-brand-logo {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
   width: 56px;
   height: 56px;
   padding: 8px;
   border-radius: var(--ak-radius-md);
   background: #ffffff;
+  color: #2563eb;
   box-shadow: 0 12px 32px rgba(37, 99, 235, 0.35);
   transition: transform 0.4s cubic-bezier(0.175, 0.885, 0.32, 1.275);
 }
