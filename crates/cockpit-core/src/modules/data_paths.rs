@@ -225,6 +225,11 @@ fn without_compatibility_alias_at(path: &Path, base: &Path) -> PathBuf {
 }
 
 fn select_root(base: &Path, dev: bool) -> Result<RootSelection, String> {
+    if let Some(base_metadata) = metadata_if_present(base)? {
+        if !base.is_dir() && !is_directory_link(&base_metadata) {
+            return Err(format!("数据根目录不可用: {}", base.display()));
+        }
+    }
     let current = base.join(if dev { DEV_DATA_DIR } else { DATA_DIR });
     let legacy = base.join(if dev {
         LEGACY_DEV_DATA_DIR
