@@ -18,7 +18,7 @@
     "desktopPermissionTurbo": "全自动",
     "desktopQuotaCapsule": "额度胶囊",
     "restoreDesktopDefaults": "恢复客户端默认",
-    "desktopSettingsHint": "从 Cockpit Tools 启动 Antigravity 桌面版时，应用布局和本机默认权限。",
+    "desktopSettingsHint": "从 AIFast Link 启动 Antigravity 桌面版时，应用布局和本机默认权限。",
     "desktopLanguageChinese": "简体中文",
     "initializeTitle": "Antigravity IDE 尚未初始化",
     "initializeThenSwitch": "先打开 IDE，初始化后即可切号。",
@@ -217,14 +217,14 @@
     "commonSettings": "常用设置",
     "automation": {
       "invalidPlatform": "未知账号平台。运行 cockpit-cli account platforms 查看支持的平台 ID。",
-      "hostUnavailable": "请启动使用此数据目录的 Cockpit Tools 桌面端后重试。",
-      "responseTimeout": "Cockpit Tools 未在限时内返回结果。重复修改前，请先核对当前状态。",
+      "hostUnavailable": "请启动使用此数据目录的 AIFast Link 桌面端后重试。",
+      "responseTimeout": "AIFast Link 未在限时内返回结果。重复修改前，请先核对当前状态。",
       "versionMismatch": "CLI 与桌面端的账号自动化协议版本不一致，请同步更新。",
       "unauthorized": "本机账号自动化请求鉴权失败。",
       "invalidAccountId": "请传入所选平台或 API 服务成员列表中的账号 ID。",
       "accountNotFound": "在所选平台中未找到该账号。",
-      "operationFailed": "Cockpit Tools 未能完成操作，请查看应用日志。",
-      "appPathMissing": "请在 Cockpit Tools 中设置客户端路径后重试切号。",
+      "operationFailed": "AIFast Link 未能完成操作，请查看应用日志。",
+      "appPathMissing": "请在 AIFast Link 中设置客户端路径后重试切号。",
       "appPathMissingAfterSwitch": "账号已切换，请先设置客户端路径再启动。",
       "switchBusy": "该客户端正在切号，请等待完成后重试。",
       "quotaUnsupported": "此账号类型无法通过该命令实时刷新额度，可去掉 --refresh 查询上次保存的额度。",
@@ -256,7 +256,7 @@
     "apiBudget": {
       "sharedPool": "共享额度",
       "keyScope": "当前 Key",
-      "upgradeRequired": "请升级网关所在电脑的 Cockpit Tools，以查看统计和请求记录。",
+      "upgradeRequired": "请升级网关所在电脑的 AIFast Link，以查看统计和请求记录。",
       "gatewayName": "Cockpit 网关",
       "accountingNote": "已记录扣额不随价格重算变化；估算价值可能不同。预算按 UTC 重置。",
       "preparing": "正在后台整理历史统计，请稍后重试。",
@@ -333,7 +333,7 @@
       "waiting": "等待会话用量记录",
       "refreshFailed": "额度刷新失败，已保留上次结果。请重试。",
       "refreshPartial": "部分账号额度刷新失败，已保留可用结果。",
-      "hostUnavailable": "Cockpit Tools 未连接，已暂停刷新。",
+      "hostUnavailable": "AIFast Link 未连接，已暂停刷新。",
       "refreshing": "刷新中…",
       "recent": "最近记录",
       "recentAccount": "最近使用账号",
@@ -782,7 +782,7 @@
         "failed": "接入 Codex 失败：{{error}}"
       }
     },
-    "appName": "Cockpit Tools",
+    "appName": "AIFast Link",
     "collapse": "收起",
     "confirmDelete": "确认删除",
     "confirmDeleteTag": "确认删除标签",
@@ -863,7 +863,7 @@
       "backToCurrent": "返回",
       "switchToThisAccount": "切换",
       "openDetails": "打开详情页",
-      "openCockpitTools": "打开 Cockpit Tools"
+      "openCockpitTools": "打开 AIFast Link"
     },
     "empty": {
       "title": "暂无账号",
@@ -933,17 +933,17 @@
   },
   "sponsors": {
     "pageTitle": "赞助商",
-    "pageDesc": "感谢以下赞助商支持 Cockpit Tools。",
+    "pageDesc": "感谢以下赞助商支持 AIFast Link。",
     "loading": "正在加载赞助商...",
     "emptyTitle": "暂无赞助商",
     "emptyDesc": "当前远端未开启赞助商模块。",
     "listAriaLabel": "赞助商列表",
-    "defaultDescription": "感谢支持 Cockpit Tools。",
+    "defaultDescription": "感谢支持 AIFast Link。",
     "openSponsor": "查看"
   },
   "relay": {
     "pageTitle": "专属中转站",
-    "pageDesc": "为 Cockpit Tools 用户提供的合作 API 服务，可用于 Codex API Key 账号。",
+    "pageDesc": "为 AIFast Link 用户提供的合作 API 服务，可用于 Codex API Key 账号。",
     "loading": "正在加载中转站...",
     "emptyTitle": "中转站未开启",
     "emptyDesc": "当前远端配置未开启专属中转站。",
@@ -972,16 +972,16 @@
   },
   "apiKeyFun": {
     "eyebrow": "中转站",
-    "title": "APIKEY.FUN 中转站",
-    "description": "Cockpit 官方合作中转站，为用户提供稳定、开放、高性价比的大模型 API 接入服务。支持 Claude、ChatGPT、Grok、Gemini、智谱 GLM、Kimi、DeepSeek 等主流模型，适合在 Codex、Gemini CLI、Claude Code 及其他开发工具中统一配置使用。通过 Cockpit 专属链接注册，可享受最高充值永久 95 折优惠。",
+    "title": "AIFast Link",
+    "description": "AIFast Link 专注 GPT 与 Claude 系列模型 API 接入，服务代码开发、内容创作、智能问答与自动化工作流。支持 OpenAI 兼容协议，可在 Codex、Claude Code、Gemini CLI、Cherry Studio、Chatbox、Dify 等工具中统一配置使用。",
     "register": "专属注册链接",
     "docs": "官方文档",
     "viewNow": "立即查看",
     "queryTitle": "密钥额度查询",
-    "queryDesc": "输入 APIKEY.FUN 的 API Key 后自动查询额度。",
+    "queryDesc": "输入 AIFast Link 的 API Key 后自动查询额度。",
     "keyNotSet": "未输入秘钥",
     "apiKeyLabel": "API 密钥",
-    "apiKeyPlaceholder": "粘贴 APIKEY.FUN 控制台创建的 API Key",
+    "apiKeyPlaceholder": "粘贴 AIFast Link 控制台创建的 API Key",
     "hideKey": "隐藏",
     "showKey": "显示",
     "endpointLabel": "接入端点",
@@ -992,7 +992,7 @@
     "saving": "写入中",
     "saveSuccess": "已写入 Codex Provider：{{name}}",
     "toolsTitle": "一键写入客户端",
-    "toolsDesc": "按 APIKEY.FUN 文档和 CC Switch 的落盘方式，直接写入本机客户端配置文件。",
+    "toolsDesc": "按 AIFast Link 文档和 CC Switch 的落盘方式，直接写入本机客户端配置文件。",
     "endpoint": {
       "global": "全球线路",
       "globalDesc": "官方默认 API Base，适合大多数网络环境。",
@@ -1108,8 +1108,8 @@
       "addToGeminiCliFailed": "添加到 Gemini CLI 失败：{{error}}"
     },
     "prefill": {
-      "codexReady": "已填入 APIKEY.FUN 配置，请确认后添加到 Codex。",
-      "claudeDesktopReady": "已带入 APIKEY.FUN 配置，请确认后添加到 Claude。"
+      "codexReady": "已填入 AIFast Link 配置，请确认后添加到 Codex。",
+      "claudeDesktopReady": "已带入 AIFast Link 配置，请确认后添加到 Claude。"
     },
     "table": {
       "name": "名称",
@@ -1125,7 +1125,7 @@
       "title": "使用 API 密钥",
       "family": "分组",
       "platform": "当前系统",
-      "unsupportedGroup": "Cockpit Tools 暂无适用于 APIKEY.FUN {{family}} 接口的客户端配置模板。可以在支持该接口的客户端里手动配置。"
+      "unsupportedGroup": "AIFast Link 暂无适用于 AIFast Link {{family}} 接口的客户端配置模板。可以在支持该接口的客户端里手动配置。"
     },
     "campaign": {
       "badge": "双11",
@@ -1391,12 +1391,12 @@
         "summary": "普通模型使用当前订阅；带前缀模型（如 cpa/gpt-5.6-sol）转发到第三方 API。两者都依赖本地分流服务。",
         "rowSummary": "普通模型使用当前订阅；带前缀模型（如 cpa/gpt-5.6-sol）转发到第三方 API。两者都依赖本地分流服务。",
         "confirmEnableTitle": "开启第三方 API 路由？",
-        "confirmEnableMessage": "开启后，Codex 的模型请求将通过 Cockpit Tools 本地服务分流。服务未运行时，官方订阅和第三方模型都可能无法使用。\n\n确认开启吗？",
+        "confirmEnableMessage": "开启后，Codex 的模型请求将通过 AIFast Link 本地服务分流。服务未运行时，官方订阅和第三方模型都可能无法使用。\n\n确认开启吗？",
         "confirmEnableAction": "确认开启",
         "confirmDisableTitle": "关闭第三方 API 路由？",
         "confirmDisableMessage": "关闭并生效后将停止本地网关、恢复官方原生直连，所有第三方模型将不可用。\n\n确认关闭吗？",
         "confirmDisableAction": "确认关闭",
-        "modalTip": "开启后，官方订阅和第三方模型都会经过本地分流服务。请保持 Cockpit Tools 后台运行；服务异常时会自动恢复，连续失败则回退官方配置。",
+        "modalTip": "开启后，官方订阅和第三方模型都会经过本地分流服务。请保持 AIFast Link 后台运行；服务异常时会自动恢复，连续失败则回退官方配置。",
         "modelRequired": "每个已启用的 API 路由至少需要选择一个模型。",
         "runningSaveTitle": "路由配置何时生效？",
         "runningSaveMessage": "此 Codex 实例正在运行。立即替换本地服务会中断当前对话。\n\n选择“保存并重启 Codex”立即生效；选择“仅保存，稍后生效”不会影响当前会话。",
@@ -1561,7 +1561,7 @@
       "platform": "平台"
     },
     "title": "应用设置",
-    "subtitle": "个性化您的 Cockpit Tools 体验。",
+    "subtitle": "个性化您的 AIFast Link 体验。",
     "general": {
       "accountLevelRefreshSummary": "展开配置",
       "accountLevelRefreshSummaryActive": "已配置 {{count}} 个账号",
@@ -1635,7 +1635,7 @@
       "floatingCardStartupDesc": "应用启动后默认展示悬浮账号卡片",
       "floatingCardAlwaysOnTop": "悬浮卡片默认置顶",
       "floatingCardAlwaysOnTopDesc": "新打开的悬浮卡片窗口默认保持置顶",
-      "appAutoLaunch": "开机自启动 Cockpit Tools",
+      "appAutoLaunch": "开机自启动 AIFast Link",
       "appAutoLaunchDesc": "系统登录后自动启动应用。若 Windows 开机时出现 PowerShell 报错，请先关闭此选项。",
       "startupWakeupDisabled": "关闭",
       "startupWakeupImmediate": "立即唤醒",
@@ -1645,7 +1645,7 @@
       "floatingCardShowNowAction": "显示悬浮卡片",
       "dataDir": "数据目录",
       "dataDirDesc": "账号与配置文件的存储位置。",
-      "dataDirPending": "重启后，Cockpit Tools 将读取 {{path}} 中的数据。",
+      "dataDirPending": "重启后，AIFast Link 将读取 {{path}} 中的数据。",
       "dataDirPendingDefault": "重启后将使用默认目录。",
       "dataDirEnvironment": "当前启动使用 COCKPIT_TOOLS_DATA_DIR 指定的目录。",
       "topRightAdVisible": "显示顶部推广",
@@ -1670,7 +1670,7 @@
       "codexSyncWsl": "同步 Codex 到 WSL",
       "codexSyncWslDesc": "切换默认 Codex 账号后，同时把 auth.json 和 config.toml 写入 WSL 的 Codex 配置目录。",
       "codexAppUiInjection": "显示 API 服务额度",
-      "codexAppUiInjectionDesc": "绑定 API 服务的 Codex 底栏显示所选模型的额度（GPT 5h／周配额、DeepSeek 余额或 Grok 额度）及当前会话的输出速度、缓存命中率。点击可查看额度、会话指标和 API 服务统计，切换当前会话／全部服务的请求记录，查看更多或刷新。会话关联不明或有效计时不足时，对应指标显示 —。需保持 Cockpit Tools 在后台运行；额度更新需要网络。",
+      "codexAppUiInjectionDesc": "绑定 API 服务的 Codex 底栏显示所选模型的额度（GPT 5h／周配额、DeepSeek 余额或 Grok 额度）及当前会话的输出速度、缓存命中率。点击可查看额度、会话指标和 API 服务统计，切换当前会话／全部服务的请求记录，查看更多或刷新。会话关联不明或有效计时不足时，对应指标显示 —。需保持 AIFast Link 在后台运行；额度更新需要网络。",
       "codexAppUiInjectionPoolLabel": "账号",
       "codexAppUiInjectionWeeklyLabel": "周",
       "codexAppUiInjectionFiveHourLabel": "5h",
@@ -1925,7 +1925,7 @@
         "quotaCompatDesc": "API 服务和通过 Cockpit 切换的 OAuth 绑定 API Key 实例始终允许提交文本。上游真实额度和生图限制仍然生效。此开关适用于手动配置的 OAuth 与外部 API 混合模式。",
         "configFailed": "设置读取或保存失败：{{error}}",
         "nativePredictions": "原生下一步预测（Tab）",
-        "nativePredictionsDesc": "默认开启。使用当前对话的 API 供应商和模型生成下一条消息建议，会产生额外的 API 用量。修改后请重启相关 Codex 实例，并保持 Cockpit Tools 运行。"
+        "nativePredictionsDesc": "默认开启。使用当前对话的 API 供应商和模型生成下一条消息建议，会产生额外的 API 用量。修改后请重启相关 Codex 实例，并保持 AIFast Link 运行。"
       },
       "menuBarQuotaLayout": "额度布局",
       "menuBarQuotaLayoutDesc": "横向单行使用较大字体；紧凑双行同时展示两种窗口期剩余额度，节省菜单栏占用空间，仅有一个窗口期时回落为横向单行。",
@@ -2167,7 +2167,7 @@
       }
     },
     "network": {
-      "apiTitle": "反重力驾驶舱 API",
+      "apiTitle": "AIFast Link API",
       "wsService": "WebSocket 服务",
       "wsServiceDesc": "允许外部程序（如 VS Code 插件）连接控制",
       "preferredPort": "首选端口",
@@ -2207,7 +2207,7 @@
       "proxyUrlRequired": "启用全局代理时，代理地址不能为空。"
     },
     "about": {
-      "appName": "Cockpit Tools",
+      "appName": "AIFast Link",
       "slogan": "专业账号管理解决方案",
       "author": "主作者",
       "wechat": "微信公众号",
@@ -2235,7 +2235,10 @@
       "releaseHistorySectionChanged": "变更",
       "releaseHistorySectionFixed": "修复",
       "releaseHistorySectionRemoved": "移除",
-      "downloadThisVersion": "下载此版本"
+      "downloadThisVersion": "下载此版本",
+      "website": "官方网站",
+      "shop": "发卡站",
+      "shopDesc": "充值卡 / 成品号"
     },
     "saveSettings": "保存设置",
     "keysVault": {
@@ -3031,7 +3034,7 @@
     "stoppingApiService": "正在关闭 API 服务...",
     "stopApiServiceFailed": "无法关闭 API 服务，请先停用后重试。",
     "stopApiServiceFailedContinue": "API 服务未正常关闭，将继续重启...",
-    "installFailedTranslocated": "应用正在只读位置运行（macOS App Translocation），无法安装更新。请退出 Cockpit Tools，在访达中将其移动到“应用程序”文件夹，重新打开后再重试更新。"
+    "installFailedTranslocated": "应用正在只读位置运行（macOS App Translocation），无法安装更新。请退出 AIFast Link，在访达中将其移动到“应用程序”文件夹，重新打开后再重试更新。"
   },
   "closeDialog": {
     "minimizeWindow": "最小化",
@@ -3605,11 +3608,11 @@
     },
     "exportFormat": {
       "label": "导出格式",
-      "cockpitTools": "Cockpit Tools",
+      "cockpitTools": "AIFast Link",
       "authJson": "官方 auth.json",
       "sub2api": "sub2api 格式",
       "cpa": "cpa 格式",
-      "agentIdentityCpaUnsupported": "Agent Identity 账号不支持 cpa 格式，请使用 Cockpit Tools 或 sub2api 格式导出。",
+      "agentIdentityCpaUnsupported": "Agent Identity 账号不支持 cpa 格式，请使用 AIFast Link 或 sub2api 格式导出。",
       "agentIdentityPrivateKeyNotice": "导出内容包含 Agent Identity 私钥，可用于在其他设备恢复账号。请像密码一样妥善保管。",
       "buildFailed": "无法生成导出内容：所选账号包含不支持的类型或认证信息不完整。",
       "downloadAll": "一键下载全部",
@@ -3786,8 +3789,8 @@
       "testAuthFailed": "服务可达，但鉴权失败：{{detail}}。请检查 API 服务密钥或账号登录状态。",
       "testServiceUnavailable": "服务可达，但当前不可用：{{detail}}。请检查服务是否启用、账号集合是否为空或账号是否可用。",
       "gatewayErrors": {
-        "authUnavailable": "账号池当前没有可调度账号；账号可能正在冷却、授权失效或额度受限，请在 Cockpit Tools 的 API 服务页查看账号状态。",
-        "authNotFound": "账号池当前没有已配置的可用账号，请在 Cockpit Tools 的 API 服务页添加或启用账号。",
+        "authUnavailable": "账号池当前没有可调度账号；账号可能正在冷却、授权失效或额度受限，请在 AIFast Link 的 API 服务页查看账号状态。",
+        "authNotFound": "账号池当前没有已配置的可用账号，请在 AIFast Link 的 API 服务页添加或启用账号。",
         "accountConcurrencyExceeded": "账号并发已达上限，请稍后重试。",
         "providerRetryAfter": "供应商要求暂停请求，请在 {{seconds}} 秒后重试。",
         "audioInvalidRequest": "音频请求无效：{{detail}}",
@@ -4155,7 +4158,7 @@
       },
       "providers": {
         "cockpit_api": {
-          "name": "Cockpit Api"
+          "name": "AIFast Link"
         },
         "openai_official": {
           "name": "OpenAI Official"
@@ -4251,7 +4254,7 @@
       }
     },
     "cockpitApi": {
-      "panelTitle": "Cockpit Api 服务面板",
+      "panelTitle": "AIFast Link 服务面板",
       "servicePanel": "服务面板",
       "balance": "额度",
       "requests": "请求",
@@ -8324,7 +8327,7 @@
       "statusOn": "已开启",
       "statusOff": "已关闭",
       "connection": "关闭遥测后，手机仍可配对并与电脑实时通信。",
-      "launchScope": "遥测设置适用于由 Cockpit Tools 启动的 T3 Code 默认实例。",
+      "launchScope": "遥测设置适用于由 AIFast Link 启动的 T3 Code 默认实例。",
       "restartPending": "设置已保存。重启 T3 Code 后，遥测设置生效。",
       "environmentBlocked": "已由环境变量 {{variable}} 关闭。",
       "policyBlocked": "已由系统策略关闭。",
@@ -8505,7 +8508,7 @@
     },
     "planUnlinked": "未关联",
     "usagePending": "待同步",
-    "syncUnavailable": "无法同步隧道配额。请从 Cockpit Tools 启动 T3 Code 并登录此账号。",
+    "syncUnavailable": "无法同步隧道配额。请从 AIFast Link 启动 T3 Code 并登录此账号。",
     "pendingSyncIdentity": "待启动同步身份",
     "overview": {
       "setDefaultAccount": "设为默认",
@@ -9504,7 +9507,7 @@
     "apiKey": {
       "desc": "保存 Claude CLI API Key 作为独立凭证；切换或启动 CLI 时会写入 Claude Code settings.json 的 env，不会写入 Claude 登录态。",
       "nameLabel": "账号名称",
-      "namePlaceholder": "可选，例如 APIKEY.FUN",
+      "namePlaceholder": "可选，例如 AIFast Link",
       "keyLabel": "API 密钥",
       "placeholder": "粘贴供应商 API Key",
       "hide": "隐藏 API Key",
@@ -9706,8 +9709,8 @@
     "desc": "管理 OpenCode Go / Zen 档 API Key，并按档位筛选列表。密钥保存在本机应用数据目录。"
   },
   "chatgptPlan": {
-    "callbackReceived": "授权回调已接收，请返回 Cockpit Tools 查看结果。",
-    "callbackFailed": "回调无效或授权未完成，请返回 Cockpit Tools 重试。",
+    "callbackReceived": "授权回调已接收，请返回 AIFast Link 查看结果。",
+    "callbackFailed": "回调无效或授权未完成，请返回 AIFast Link 重试。",
     "title": "ChatGPT 套餐",
     "description": "独立授权 ChatGPT 套餐，为 API 服务提供模型调用。",
     "localStatsHint": "请求数和 Token 用量仅统计本 API 服务的调用；套餐余额请到 ChatGPT 查看。",
@@ -9716,7 +9719,7 @@
     "manage": "管理",
     "manageTitle": "管理套餐授权",
     "connectTitle": "OpenAI 官方授权",
-    "consent": "允许 Cockpit Tools 使用你的 ChatGPT 套餐完成模型请求。用量和限额可在 ChatGPT 设置中管理。",
+    "consent": "允许 AIFast Link 使用你的 ChatGPT 套餐完成模型请求。用量和限额可在 ChatGPT 设置中管理。",
     "credentialsHint": "套餐凭据独立保存在本机，由 API 服务自动续期。原有 Codex 授权和切号流程保持不变。",
     "waiting": "等待浏览器完成授权…",
     "reopen": "重新打开",
@@ -10098,7 +10101,7 @@
     },
     "rebuildConfirm": {
       "title": "重新扫描",
-      "message": "将清空 Cockpit Tools 的本地扫描缓存，并以只读方式重新读取全部 Antigravity 会话数据。确认继续？"
+      "message": "将清空 AIFast Link 的本地扫描缓存，并以只读方式重新读取全部 Antigravity 会话数据。确认继续？"
     },
     "status": {
       "scanning": "正在扫描 Antigravity 会话数据库…",

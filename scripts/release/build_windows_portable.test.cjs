@@ -30,10 +30,10 @@ test('builds a portable archive with the executable, resources and loader DLL', 
     outputDir,
     version: '1.2.3',
   });
-  assert.equal(path.basename(archivePath), 'Cockpit.Tools_1.2.3_x64-portable.zip');
+  assert.equal(path.basename(archivePath), 'AIFast.Link_1.2.3_x64-portable.zip');
   const archive = fs.readFileSync(archivePath).toString('latin1');
-  assert.match(archive, /Cockpit\.Tools_1\.2\.3_x64-portable\/cockpit_tools\.exe/);
-  assert.match(archive, /Cockpit\.Tools_1\.2\.3_x64-portable\/resources\/sidecar\.exe/);
-  assert.match(archive, /Cockpit\.Tools_1\.2\.3_x64-portable\/README\.txt/);
+  assert.match(archive, /AIFast\.Link_1\.2\.3_x64-portable\/cockpit_tools\.exe/);
+  assert.match(archive, /AIFast\.Link_1\.2\.3_x64-portable\/resources\/sidecar\.exe/);
+  assert.match(archive, /AIFast\.Link_1\.2\.3_x64-portable\/README\.txt/);
   assert.doesNotMatch(archive, /cockpit-cliproxy/);
 });

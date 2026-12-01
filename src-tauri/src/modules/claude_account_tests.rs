@@ -918,23 +918,23 @@ fn desktop_login_component_cleanup_removes_only_owned_cache_dirs() {
             1,
             1,
         );
-        account.api_base_url = Some("https://api.apikey.fun".to_string());
-        account.api_provider_website = Some("https://apikey.fun".to_string());
+        account.api_base_url = Some("https://aifast.link".to_string());
+        account.api_provider_website = Some("https://aifast.link".to_string());
         account.api_provider_api_key_url =
-            Some("https://apikey.fun/register?aff=cockpit".to_string());
+            Some("https://aifast.link/sign-up?aff=Yn4q".to_string());
 
         assert!(migrate_legacy_apikey_fun_urls(&mut account));
         assert_eq!(
             account.api_base_url.as_deref(),
-            Some("https://api.apikey.fan")
+            Some("https://www.aifast.link")
         );
         assert_eq!(
             account.api_provider_website.as_deref(),
-            Some("https://apikey.fan")
+            Some("https://www.aifast.link")
         );
         assert_eq!(
             account.api_provider_api_key_url.as_deref(),
-            Some("https://apikey.fan/register?aff=cockpit")
+            Some("https://www.aifast.link/sign-up?aff=Yn4q")
         );
 
         assert!(!migrate_legacy_apikey_fun_urls(&mut account));

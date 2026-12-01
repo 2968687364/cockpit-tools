@@ -117,7 +117,7 @@ fn run(output: PathBuf) -> Result<(), String> {
     }));
     state.lock().unwrap().save();
     let mut context = crate::create_app_context();
-    context.config_mut().identifier = "com.jlcodes.cockpit-tools.frontend-smoke".into();
+    context.config_mut().identifier = "com.aifast.link.frontend-smoke".into();
     context.config_mut().app.windows.clear();
     let handler_state = state.clone();
     let setup_state = state.clone();
@@ -184,7 +184,7 @@ fn run(output: PathBuf) -> Result<(), String> {
         })
         .setup(move |app| {
             WebviewWindowBuilder::new(app, "main", WebviewUrl::App("index.html".into()))
-                .title("Cockpit Tools — isolated frontend verification")
+                .title("AIFast Link — isolated frontend verification")
                 .inner_size(1280.0, 800.0)
                 .visible(false)
                 .data_directory(output.join("webview"))

@@ -667,6 +667,7 @@ export const mergeCodexModelProviderApiKeysFromAccounts = serializedProviderMuta
         enableModePreference: 'auto', apiKeys: [], createdAt: now, updatedAt: now,
       };
       enforceDeepSeekProvider(provider);
+      migrateCodexModelProviderVisionCapabilities(provider);
       providers.push(provider);
       byEndpoint.set(endpoint, provider);
       changed = true;

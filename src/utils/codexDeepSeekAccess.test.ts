@@ -159,8 +159,8 @@ test("DeepSeek Chat Completions accounts can query usage", () => {
   );
 });
 
-test("APIKEY.FUN Anthropic accounts can query and display usage", () => {
-  const relay = account({ auth_mode: "apikey", api_base_url: "https://api.apikey.fan", api_wire_api: "anthropic", openai_api_key: "test" });
+test("AIFast Link Anthropic accounts can query and display usage", () => {
+  const relay = account({ auth_mode: "apikey", api_base_url: "https://www.aifast.link", api_wire_api: "anthropic", openai_api_key: "test" });
   assert.equal(isCodexApiKeyUsageQueryEligible(relay), true);
   assert.equal(shouldShowCodexApiKeyUsagePanel(relay), true);
   assert.equal(shouldShowCodexApiKeyUsagePanel(relay, true), false);

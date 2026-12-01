@@ -1,19 +1,19 @@
 const ZH_SECTION_HEADER = '## 更新日志（中文）';
 const EN_SECTION_HEADER = '## Changelog (English)';
 const GITHUB_RELEASE_TAG_BASE_URL =
-  'https://github.com/jlcodes99/cockpit-tools/releases/tag/v';
+  'https://github.com/2968687364/cockpit-tools/releases/tag/v';
 const RELEASE_HIGHLIGHTS: Record<string, { zh: string; en: string }> = {
-  '1.3.1': {
+  '1.5.5': {
     zh: `### 重要更新
 
-- **Codex API 生图兼容恢复**：修复第三方 API 服务与 API Key provider 无法使用 Codex 内置生图的问题；提供 \`gpt-image-2\` 的供应商及多开实例现在会自动写入所需配置。
-- **Codex SSH 账号同步**：支持主机管理、连接测试、同步 \`auth.json\` / \`config.toml\`、远端哈希校验、切号后自动同步，并在可能时重载远端 Codex app-server/daemon。
-- **Codex 切号支持同步 Hermes 鉴权**：开启后，OAuth 账号切号会同步写入 \`~/.hermes/auth.json\`；API Key 账号自动跳过，同步失败不会阻断切号。`,
+- **AIFast Link 品牌与服务整合**：全面切换至 AIFast Link 官网、中转站（new-api）与发卡渠道。
+- **离线内置兜底配置**：离线或远端拉取失败时自动启用内置中转站与发卡配置。
+- **更新与隐私隔离**：启用独立数据目录（\`.aifastlink\`）、独立端口及专属应用签名。`,
     en: `### Highlights
 
-- **Codex API image generation compatibility restored**: third-party API Service and API Key providers can use built-in Codex image generation again; providers exposing \`gpt-image-2\` and managed instances now receive the required configuration.
-- **Codex account sync over SSH**: manage hosts, test connections, sync \`auth.json\` / \`config.toml\`, verify remote hashes, sync after account switches, and reload the remote Codex app-server/daemon when possible.
-- **Optional Hermes auth sync on Codex switch**: OAuth account switches can update \`~/.hermes/auth.json\`; API Key accounts are skipped and sync failures do not block switching.`,
+- **AIFast Link rebrand & relay integration**: Switched to AIFast Link site, relay service (\`new-api\`), and card shop endpoints.
+- **Bundled offline fallback**: Built-in announcement and relay configuration when offline or external network is disabled.
+- **Isolated runtime paths & updater**: Dedicated \`.aifastlink\` data directory, ports, DeepLink schemes, and update signing key.`,
   },
 };
 
@@ -134,7 +134,7 @@ export function resolveUpdaterDownloadUrl(
 
   const safeVersion = version.trim();
   if (!safeVersion) {
-    return 'https://github.com/jlcodes99/cockpit-tools/releases/latest';
+    return 'https://github.com/2968687364/cockpit-tools/releases/latest';
   }
   return `${GITHUB_RELEASE_TAG_BASE_URL}${encodeURIComponent(safeVersion)}`;
 }

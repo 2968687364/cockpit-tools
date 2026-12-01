@@ -15,6 +15,18 @@ const ANNOUNCEMENT_FORCE_REFRESH_ATTEMPTS_FILE: &str =
 const ANNOUNCEMENT_READ_IDS_FILE: &str = "announcement_read_ids.json";
 const ANNOUNCEMENT_LOCAL_OVERRIDE_FILE: &str = "announcements.local.json";
 const CACHE_TTL_MS: i64 = 3_600_000;
+const BUNDLED_ANNOUNCEMENTS_JSON: &str = include_str!("../../../announcements.json");
+
+fn load_bundled_announcements() -> Option<AnnouncementResponse> {
+    let trimmed = BUNDLED_ANNOUNCEMENTS_JSON.trim_start_matches('\u{feff}');
+    match serde_json::from_str::<AnnouncementResponse>(trimmed) {
+        Ok(data) => Some(data),
+        Err(err) => {
+            logger::log_warn(&format!("[Announcement] 解析内置兜底公告失败: {}", err));
+            None
+        }
+    }
+}
 
 #[derive(Debug, Clone, Serialize, Deserialize)]
 #[serde(rename_all = "camelCase")]
@@ -347,7 +359,7 @@ fn get_workspace_announcement_path() -> Option<PathBuf> {
 fn parse_announcement_file(path: &Path) -> Result<AnnouncementResponse, String> {
     let content = fs::read_to_string(path)
         .map_err(|e| format!("读取公告文件失败({}): {}", path.display(), e))?;
-    serde_json::from_str::<AnnouncementResponse>(&content)
+    serde_json::from_str::<AnnouncementResponse>(content.trim_start_matches('\u{feff}'))
         .map_err(|e| format!("解析公告文件失败({}): {}", path.display(), e))
 }
 
@@ -378,14 +390,15 @@ fn load_cache() -> Result<Option<AnnouncementCache>, String> {
         return Ok(None);
     }
     let content = fs::read_to_string(&path).map_err(|e| format!("读取公告缓存失败: {}", e))?;
+    let content = content.trim_start_matches('\u{feff}');
     if content.trim().is_empty() {
         return Ok(None);
     }
-    if let Ok(cache) = serde_json::from_str::<AnnouncementCache>(&content) {
+    if let Ok(cache) = serde_json::from_str::<AnnouncementCache>(content) {
         return Ok(Some(cache));
     }
 
-    if let Ok(legacy) = serde_json::from_str::<AnnouncementCacheLegacy>(&content) {
+    if let Ok(legacy) = serde_json::from_str::<AnnouncementCacheLegacy>(content) {
         return Ok(Some(AnnouncementCache {
             time: legacy.time,
             data: AnnouncementResponse {
@@ -951,7 +964,7 @@ async fn fetch_remote_announcements() -> Result<AnnouncementResponse, String> {
     logger::log_info("[Announcement] 从远端拉取公告");
 
     let client = reqwest::Client::builder()
-        .user_agent("Cockpit-Tools")
+        .user_agent("AIFast-Link")
         .timeout(std::time::Duration::from_secs(10))
         .build()
         .map_err(|e| format!("创建公告 HTTP 客户端失败: {}", e))?;
@@ -970,9 +983,11 @@ async fn fetch_remote_announcements() -> Result<AnnouncementResponse, String> {
         return Err(format!("远端公告接口返回异常状态: {}", response.status()));
     }
 
-    response
-        .json()
+    let text = response
+        .text()
         .await
+        .map_err(|e| format!("读取远端公告响应失败: {}", e))?;
+    serde_json::from_str::<AnnouncementResponse>(text.trim_start_matches('\u{feff}'))
         .map_err(|e| format!("解析远端公告失败: {}", e))
 }
 
@@ -1062,6 +1077,10 @@ async fn load_announcements_raw() -> Result<AnnouncementResponse, String> {
             logger::log_info("[Announcement] 外连已关闭，使用本地缓存公告");
             return Ok(cache.data);
         }
+        if let Some(bundled) = load_bundled_announcements() {
+            logger::log_info("[Announcement] 外连已关闭且无本地缓存，使用内置兜底公告");
+            return Ok(bundled);
+        }
         return Err("外连已关闭，无法拉取远端公告".to_string());
     }
 
@@ -1092,6 +1111,10 @@ async fn load_announcements_raw() -> Result<AnnouncementResponse, String> {
             ));
             if let Some(cache) = load_cache()? {
                 return Ok(cache.data);
+            }
+            if let Some(bundled) = load_bundled_announcements() {
+                logger::log_info("[Announcement] 远端与缓存均不可用，使用内置兜底公告");
+                return Ok(bundled);
             }
             Err(err)
         }

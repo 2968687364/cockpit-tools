@@ -21,7 +21,7 @@ const COCKPIT_API_PROVIDER_ID: &str = "cockpit_api";
 const LEGACY_NEW_API_PROVIDER_ID: &str = "new_api";
 const COCKPIT_API_PLAN_TYPE: &str = "Cockpit Api";
 const LEGACY_NEW_API_EXCLUSIVE_PLAN_TYPE: &str = "NEW_API_EXCLUSIVE";
-const COCKPIT_API_BASE_URL: &str = "https://chongcodex.cn/v1";
+const COCKPIT_API_BASE_URL: &str = "https://www.aifast.link/v1";
 const CODEX_DESKTOP_ORIGINATOR: &str = "Codex Desktop";
 const CHATGPT_WEB_REFERER: &str = "https://chatgpt.com/";
 const CHATGPT_WEB_USER_AGENT: &str = "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/147.0.0.0 Safari/537.36";
@@ -1182,7 +1182,8 @@ fn is_new_api_account(account: &CodexAccount) -> bool {
         .as_deref()
         .map(|value| {
             let value = value.trim();
-            value.eq_ignore_ascii_case(COCKPIT_API_PROVIDER_ID)
+            value.eq_ignore_ascii_case("aifast_link")
+                || value.eq_ignore_ascii_case(COCKPIT_API_PROVIDER_ID)
                 || value.eq_ignore_ascii_case(LEGACY_NEW_API_PROVIDER_ID)
         })
         .unwrap_or(false)

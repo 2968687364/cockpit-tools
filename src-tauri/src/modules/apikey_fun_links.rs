@@ -1,11 +1,11 @@
-// apikey.fan 官方域名与旧域名兼容映射。
+// AIFast Link 中转站域名与规范化映射。
 
 use reqwest::Url;
 
-pub const APIKEY_FUN_PROVIDER_BASE_URL: &str = "https://api.apikey.fan/v1";
-pub const APIKEY_FUN_LEGACY_PROVIDER_BASE_URL: &str = "https://api.apikey.fun/v1";
+pub const APIKEY_FUN_PROVIDER_BASE_URL: &str = "https://www.aifast.link/v1";
+pub const APIKEY_FUN_LEGACY_PROVIDER_BASE_URL: &str = "https://aifast.link/v1";
 
-/// 把旧 `apikey.fun` 域名规范化为新的 `apikey.fan` 域名。
+/// 把未带 `www.` 的 `aifast.link` 域名规范化为 `www.aifast.link`。
 ///
 /// 仅处理已知的官方域名，返回 `None` 表示不需要迁移。
 pub fn normalize_legacy_apikey_fun_url(raw: &str) -> Option<String> {
@@ -20,9 +20,7 @@ pub fn normalize_legacy_apikey_fun_url(raw: &str) -> Option<String> {
     }
 
     let mapped_host = match parsed.host_str()?.to_ascii_lowercase().as_str() {
-        "apikey.fun" => "apikey.fan",
-        "api.apikey.fun" => "api.apikey.fan",
-        "slb.apikey.fun" => "slb.apikey.fan",
+        "aifast.link" => "www.aifast.link",
         _ => return None,
     };
 
@@ -38,23 +36,23 @@ mod tests {
     #[test]
     fn normalizes_known_legacy_hosts_and_preserves_paths() {
         assert_eq!(
-            normalize_legacy_apikey_fun_url("https://api.apikey.fun/v1"),
-            Some("https://api.apikey.fan/v1".to_string())
+            normalize_legacy_apikey_fun_url("https://aifast.link/v1"),
+            Some("https://www.aifast.link/v1".to_string())
         );
         assert_eq!(
-            normalize_legacy_apikey_fun_url("https://slb.apikey.fun"),
-            Some("https://slb.apikey.fan".to_string())
+            normalize_legacy_apikey_fun_url("https://aifast.link"),
+            Some("https://www.aifast.link".to_string())
         );
         assert_eq!(
-            normalize_legacy_apikey_fun_url("https://apikey.fun/register?aff=cockpit"),
-            Some("https://apikey.fan/register?aff=cockpit".to_string())
+            normalize_legacy_apikey_fun_url("https://aifast.link/sign-up?aff=Yn4q"),
+            Some("https://www.aifast.link/sign-up?aff=Yn4q".to_string())
         );
     }
 
     #[test]
     fn leaves_new_and_unrelated_hosts_unchanged() {
         assert_eq!(
-            normalize_legacy_apikey_fun_url("https://api.apikey.fan/v1"),
+            normalize_legacy_apikey_fun_url("https://www.aifast.link/v1"),
             None
         );
         assert_eq!(

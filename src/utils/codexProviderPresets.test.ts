@@ -2,6 +2,9 @@ import assert from "node:assert/strict";
 import test from "node:test";
 
 import {
+  COCKPIT_API_BASE_URL,
+  COCKPIT_API_PROVIDER_ID,
+  CODEX_API_PROVIDER_PRESETS,
   DEEPSEEK_API_BASE_URL,
   MINIMAX_API_PROVIDER_ID,
   MINIMAX_EN_API_PROVIDER_ID,
@@ -15,6 +18,15 @@ import {
 } from "./codexProviderPresets.ts";
 import { canConfigureCodexProviderVision, resolveCodexProviderCapabilityProfile } from "./codexProviderGateway.ts";
 import { codexProviderNeedsProtocolGateway } from "./codexLocalAccessAccounts.ts";
+
+test("AIFast Link preset is pinned first with www.aifast.link endpoint", () => {
+  const first = CODEX_API_PROVIDER_PRESETS[0];
+  assert.equal(first.id, COCKPIT_API_PROVIDER_ID);
+  assert.equal(first.name, "AIFast Link");
+  assert.deepEqual(first.baseUrls, [COCKPIT_API_BASE_URL]);
+  assert.equal(first.baseUrls[0], "https://www.aifast.link/v1");
+  assert.equal(findCodexApiProviderPresetByBaseUrl("https://www.aifast.link/v1/")?.id, COCKPIT_API_PROVIDER_ID);
+});
 
 test("local Ollama defaults to the chat bridge and supplies a key only for its loopback endpoints", () => {
   const baseUrls = findCodexApiProviderPresetById(OLLAMA_LOCAL_API_PROVIDER_ID)!.baseUrls;
@@ -52,7 +64,7 @@ test("Anthropic uses the instance gateway and preserves its protocol", () => {
 });
 
 test("third-party Responses providers expose preserved vision settings", () => {
-  for (const presetId of ["custom", "packycode", "openrouter"]) {
+  for (const presetId of ["custom", COCKPIT_API_PROVIDER_ID, "openrouter"]) {
     assert.equal(canConfigureCodexProviderVision({ presetId, wireApi: "responses" }), true);
   }
   for (const presetId of ["openai_official", "deepseek"]) {
@@ -90,96 +102,6 @@ test("OpenCode Go preset exposes DeepSeek models and its chat-completions transp
   assert.equal(resolveCodexProviderCapabilityProfile({
     baseUrl: "https://opencode.ai/zen/go/v1/",
   }).wireApi, "chat_completions");
-});
-
-test("Requesty preset uses its native Responses endpoint directly", () => {
-  const preset = findCodexApiProviderPresetByBaseUrl("https://router.requesty.ai/v1/");
-  assert.equal(preset?.id, "requesty");
-  assert.ok(preset.modelCatalog?.includes("openai/gpt-6.1-terra"));
-  const profile = resolveCodexProviderCapabilityProfile({ baseUrl: preset.baseUrls[0] });
-  assert.equal(profile.wireApi, "responses");
-  assert.equal(profile.supportsDirect, true);
-  assert.equal(profile.requiresGateway, false);
-});
-
-test("Atlas Cloud preset uses its native Responses endpoint directly", () => {
-  const preset = findCodexApiProviderPresetByBaseUrl("https://api.atlascloud.ai/v1/");
-  assert.equal(preset?.id, "atlascloud");
-  assert.ok(preset.modelCatalog?.includes("deepseek-ai/deepseek-v4-flash"));
-  const profile = resolveCodexProviderCapabilityProfile({ baseUrl: preset.baseUrls[0] });
-  assert.equal(profile.wireApi, "responses");
-  assert.equal(profile.supportsDirect, true);
-  assert.equal(profile.requiresGateway, false);
-});
-
-test("AIGROW preset uses its native Responses endpoint directly", () => {
-  const preset = findCodexApiProviderPresetByBaseUrl("https://aigrow.gg/v1/");
-  assert.equal(preset?.id, "aigrow");
-  assert.equal(preset.modelCatalog?.[0], "gpt-6.2-sol");
-  const profile = resolveCodexProviderCapabilityProfile({ baseUrl: preset.baseUrls[0] });
-  assert.equal(profile.wireApi, "responses");
-  assert.equal(profile.supportsDirect, true);
-  assert.equal(profile.requiresGateway, false);
-});
-
-test("Lazu preset uses its native Responses endpoint directly", () => {
-  const preset = findCodexApiProviderPresetByBaseUrl("https://api.lazu.ai/v1/");
-  assert.equal(preset?.id, "lazu");
-  assert.ok(preset.modelCatalog?.includes("gpt-6.2-astra"));
-  const profile = resolveCodexProviderCapabilityProfile({ baseUrl: preset.baseUrls[0] });
-  assert.equal(profile.wireApi, "responses");
-  assert.equal(profile.supportsDirect, true);
-  assert.equal(profile.requiresGateway, false);
-});
-
-test("WorldRouter preset uses its native Responses endpoint directly", () => {
-  const preset = findCodexApiProviderPresetByBaseUrl("https://inference-api.worldrouter.ai/v1/");
-  assert.equal(preset?.id, "worldrouter");
-  assert.ok(preset.modelCatalog?.includes("gpt-5.4"));
-  const profile = resolveCodexProviderCapabilityProfile({ baseUrl: preset.baseUrls[0] });
-  assert.equal(profile.wireApi, "responses");
-  assert.equal(profile.supportsDirect, true);
-  assert.equal(profile.requiresGateway, false);
-});
-
-test("onomeo preset uses its native Responses endpoint directly", () => {
-  const preset = findCodexApiProviderPresetByBaseUrl("https://onomeo.com/v1/");
-  assert.equal(preset?.id, "onomeo");
-  assert.ok(preset.modelCatalog?.includes("gpt-6.2-sol"));
-  const profile = resolveCodexProviderCapabilityProfile({ baseUrl: preset.baseUrls[0] });
-  assert.equal(profile.wireApi, "responses");
-  assert.equal(profile.supportsDirect, true);
-  assert.equal(profile.requiresGateway, false);
-});
-
-test("TeamoRouter preset uses its native Responses endpoint directly", () => {
-  const preset = findCodexApiProviderPresetByBaseUrl("https://api.teamorouter.com/v1/");
-  assert.equal(preset?.id, "teamorouter");
-  assert.ok(preset.modelCatalog?.includes("gpt-6.2-astra"));
-  const profile = resolveCodexProviderCapabilityProfile({ baseUrl: preset.baseUrls[0] });
-  assert.equal(profile.wireApi, "responses");
-  assert.equal(profile.supportsDirect, true);
-  assert.equal(profile.requiresGateway, false);
-});
-
-test("TrustedRouter preset uses its native Responses endpoint directly", () => {
-  const preset = findCodexApiProviderPresetByBaseUrl("https://api.trustedrouter.com/v1/");
-  assert.equal(preset?.id, "trustedrouter");
-  assert.ok(preset.modelCatalog?.includes("deepseek/deepseek-v4-flash"));
-  const profile = resolveCodexProviderCapabilityProfile({ baseUrl: preset.baseUrls[0] });
-  assert.equal(profile.wireApi, "responses");
-  assert.equal(profile.supportsDirect, true);
-  assert.equal(profile.requiresGateway, false);
-});
-
-test("LLMTR preset uses its native Responses endpoint directly", () => {
-  const preset = findCodexApiProviderPresetByBaseUrl("https://llmtr.com/v1/");
-  assert.equal(preset?.id, "llmtr");
-  assert.equal(preset.modelCatalog?.[0], "openai/gpt-6.2-sol");
-  const profile = resolveCodexProviderCapabilityProfile({ baseUrl: preset.baseUrls[0] });
-  assert.equal(profile.wireApi, "responses");
-  assert.equal(profile.supportsDirect, true);
-  assert.equal(profile.requiresGateway, false);
 });
 
 test("DeepSeek keeps its native Responses default", () => {

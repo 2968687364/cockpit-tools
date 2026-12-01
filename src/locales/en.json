@@ -18,7 +18,7 @@
     "desktopPermissionTurbo": "Turbo",
     "desktopQuotaCapsule": "Quota capsule",
     "restoreDesktopDefaults": "Restore client defaults",
-    "desktopSettingsHint": "Layout and default local permissions are applied when Antigravity is launched from Cockpit Tools.",
+    "desktopSettingsHint": "Layout and default local permissions are applied when Antigravity is launched from AIFast Link.",
     "desktopLanguageChinese": "Simplified Chinese",
     "initializeTitle": "Antigravity IDE needs initialization",
     "initializeThenSwitch": "Open the IDE once to enable account switching.",
@@ -217,14 +217,14 @@
     "commonSettings": "Common settings",
     "automation": {
       "invalidPlatform": "Unknown account platform. Run cockpit-cli account platforms to see the supported IDs.",
-      "hostUnavailable": "Start the Cockpit Tools desktop app for this data directory and try again.",
-      "responseTimeout": "Cockpit Tools did not return a result in time. Check the current state before repeating a change.",
+      "hostUnavailable": "Start the AIFast Link desktop app for this data directory and try again.",
+      "responseTimeout": "AIFast Link did not return a result in time. Check the current state before repeating a change.",
       "versionMismatch": "The CLI and desktop app use different account automation versions. Update them together.",
       "unauthorized": "The local account automation request could not be authenticated.",
       "invalidAccountId": "Pass an account ID from the selected platform or API service member list.",
       "accountNotFound": "The account was not found on the selected platform.",
-      "operationFailed": "Cockpit Tools could not complete the operation. See the app logs for details.",
-      "appPathMissing": "Configure the client path in Cockpit Tools and retry the switch.",
+      "operationFailed": "AIFast Link could not complete the operation. See the app logs for details.",
+      "appPathMissing": "Configure the client path in AIFast Link and retry the switch.",
       "appPathMissingAfterSwitch": "The account was switched. Configure the client path before launching it.",
       "switchBusy": "An account switch is already in progress for this client. Try again when it finishes.",
       "quotaUnsupported": "This account type has no live quota refresh through this command. Query the last saved quota without --refresh.",
@@ -256,7 +256,7 @@
     "apiBudget": {
       "sharedPool": "Shared pool",
       "keyScope": "This key",
-      "upgradeRequired": "Update Cockpit Tools on the gateway computer to view statistics and request history.",
+      "upgradeRequired": "Update AIFast Link on the gateway computer to view statistics and request history.",
       "gatewayName": "Cockpit Gateway",
       "accountingNote": "Recorded charges stay fixed when prices are recalculated; estimates may differ. Budgets reset in UTC.",
       "preparing": "Preparing historical statistics in the background. Please retry shortly.",
@@ -333,7 +333,7 @@
       "waiting": "Waiting for chat usage records",
       "refreshFailed": "Quota refresh failed. Previous results are retained. Try again.",
       "refreshPartial": "Some account quotas could not be refreshed. Available results are retained.",
-      "hostUnavailable": "Cockpit Tools is disconnected. Refresh is paused.",
+      "hostUnavailable": "AIFast Link is disconnected. Refresh is paused.",
       "refreshing": "Refreshing…",
       "recent": "Recent records",
       "recentAccount": "Last used account",
@@ -782,7 +782,7 @@
         "failed": "Failed to connect to Codex: {{error}}"
       }
     },
-    "appName": "Cockpit Tools",
+    "appName": "AIFast Link",
     "collapse": "Collapse",
     "confirmDelete": "Confirm Delete",
     "confirmDeleteTag": "Confirm Tag Deletion",
@@ -863,7 +863,7 @@
       "backToCurrent": "Back",
       "switchToThisAccount": "Switch",
       "openDetails": "Open details",
-      "openCockpitTools": "Open Cockpit Tools"
+      "openCockpitTools": "Open AIFast Link"
     },
     "empty": {
       "title": "No accounts",
@@ -933,17 +933,17 @@
   },
   "sponsors": {
     "pageTitle": "Sponsors",
-    "pageDesc": "Thanks to these sponsors for supporting Cockpit Tools.",
+    "pageDesc": "Thanks to these sponsors for supporting AIFast Link.",
     "loading": "Loading sponsors...",
     "emptyTitle": "No sponsors yet",
     "emptyDesc": "The remote sponsor module is currently disabled.",
     "listAriaLabel": "Sponsor list",
-    "defaultDescription": "Thanks for supporting Cockpit Tools.",
+    "defaultDescription": "Thanks for supporting AIFast Link.",
     "openSponsor": "Open"
   },
   "relay": {
     "pageTitle": "Exclusive Relay",
-    "pageDesc": "A partnered API service for Cockpit Tools users that can be used with Codex API Key accounts.",
+    "pageDesc": "A partnered API service for AIFast Link users that can be used with Codex API Key accounts.",
     "loading": "Loading relay...",
     "emptyTitle": "Relay disabled",
     "emptyDesc": "The remote configuration has not enabled the exclusive relay.",
@@ -972,16 +972,16 @@
   },
   "apiKeyFun": {
     "eyebrow": "Relay",
-    "title": "APIKEY.FUN",
-    "description": "The official Cockpit partner relay provides stable, open and cost-effective API access to large models. It supports leading models such as Claude, ChatGPT, Grok, Gemini, Zhipu GLM, Kimi and DeepSeek, and is suitable for unified configuration in Codex, Gemini CLI, Claude Code and other developer tools. Registering via the exclusive Cockpit link gives you a permanent discount of up to 5% on top-ups.",
+    "title": "AIFast Link",
+    "description": "AIFast Link provides GPT and Claude series model API access for coding, content creation, Q&A, and automation workflows. OpenAI-compatible and ready to configure across Codex, Claude Code, Gemini CLI, Cherry Studio, Chatbox, Dify, and more.",
     "register": "Exclusive signup",
     "docs": "Official docs",
     "viewNow": "View now",
     "queryTitle": "Key Quota Lookup",
-    "queryDesc": "Enter an APIKEY.FUN API Key to query quota automatically.",
+    "queryDesc": "Enter an AIFast Link API Key to query quota automatically.",
     "keyNotSet": "No key entered",
     "apiKeyLabel": "API Key",
-    "apiKeyPlaceholder": "Paste the API Key created in the APIKEY.FUN console",
+    "apiKeyPlaceholder": "Paste the API Key created in the AIFast Link console",
     "hideKey": "Hide",
     "showKey": "Show",
     "endpointLabel": "Endpoint",
@@ -992,7 +992,7 @@
     "saving": "Writing",
     "saveSuccess": "Written to Codex Provider: {{name}}",
     "toolsTitle": "Write Client Config",
-    "toolsDesc": "Write local client config files directly, following the APIKEY.FUN docs and CC Switch file layout.",
+    "toolsDesc": "Write local client config files directly, following the AIFast Link docs and CC Switch file layout.",
     "endpoint": {
       "global": "Global",
       "globalDesc": "Official default API Base for most network environments.",
@@ -1108,8 +1108,8 @@
       "addToGeminiCliFailed": "Failed to add to Gemini CLI: {{error}}"
     },
     "prefill": {
-      "codexReady": "APIKEY.FUN settings are filled in. Review them before adding to Codex.",
-      "claudeDesktopReady": "APIKEY.FUN settings are filled in. Confirm to add them to Claude."
+      "codexReady": "AIFast Link settings are filled in. Review them before adding to Codex.",
+      "claudeDesktopReady": "AIFast Link settings are filled in. Confirm to add them to Claude."
     },
     "table": {
       "name": "Name",
@@ -1125,7 +1125,7 @@
       "title": "Use API key",
       "family": "Group",
       "platform": "Current system",
-      "unsupportedGroup": "Cockpit Tools does not yet have a client configuration template for APIKEY.FUN’s {{family}} endpoint. You can configure it manually in a client that supports this endpoint."
+      "unsupportedGroup": "AIFast Link does not yet have a client configuration template for AIFast Link’s {{family}} endpoint. You can configure it manually in a client that supports this endpoint."
     },
     "campaign": {
       "badge": "11.11",
@@ -1391,12 +1391,12 @@
         "summary": "Unprefixed models use the current subscription; prefixed models such as cpa/gpt-5.6-sol are forwarded to a third-party API. Both depend on the local routing service.",
         "rowSummary": "Unprefixed models use the current subscription; prefixed models such as cpa/gpt-5.6-sol are forwarded to a third-party API. Both depend on the local routing service.",
         "confirmEnableTitle": "Enable third-party API routing?",
-        "confirmEnableMessage": "Codex model requests will be routed through the local Cockpit Tools service. If the service is not running, both subscription and third-party models may be unavailable.\n\nEnable routing?",
+        "confirmEnableMessage": "Codex model requests will be routed through the local AIFast Link service. If the service is not running, both subscription and third-party models may be unavailable.\n\nEnable routing?",
         "confirmEnableAction": "Enable",
         "confirmDisableTitle": "Disable third-party API routing?",
         "confirmDisableMessage": "After this change takes effect, the local gateway will stop, native subscription access will be restored, and third-party models will be unavailable.\n\nDisable routing?",
         "confirmDisableAction": "Disable",
-        "modalTip": "Subscription and third-party models both pass through the local routing service. Keep Cockpit Tools running in the background. The service recovers automatically and falls back to the official configuration after repeated failures.",
+        "modalTip": "Subscription and third-party models both pass through the local routing service. Keep AIFast Link running in the background. The service recovers automatically and falls back to the official configuration after repeated failures.",
         "modelRequired": "Each enabled API route must include at least one model.",
         "runningSaveTitle": "When should routing take effect?",
         "runningSaveMessage": "This Codex instance is running. Replacing the local service now will interrupt the current conversation.\n\nChoose Save and restart Codex to apply now, or Save for later to keep the current session unchanged.",
@@ -1561,7 +1561,7 @@
       "platform": "Platform"
     },
     "title": "Settings",
-    "subtitle": "Customize your Cockpit Tools experience.",
+    "subtitle": "Customize your AIFast Link experience.",
     "general": {
       "accountLevelRefreshSummary": "Show settings",
       "accountLevelRefreshSummaryActive": "Accounts configured: {{count}}",
@@ -1635,7 +1635,7 @@
       "floatingCardStartupDesc": "Display the floating account card automatically after app launch",
       "floatingCardAlwaysOnTop": "Keep floating card on top by default",
       "floatingCardAlwaysOnTopDesc": "New floating card windows stay on top when opened",
-      "appAutoLaunch": "Launch Cockpit Tools at login",
+      "appAutoLaunch": "Launch AIFast Link at login",
       "appAutoLaunchDesc": "Start the app after sign-in. If Windows shows a PowerShell error at boot, turn this off.",
       "startupWakeupDisabled": "Disabled",
       "startupWakeupImmediate": "Wake up immediately",
@@ -1645,8 +1645,8 @@
       "floatingCardShowNowAction": "Show floating card",
       "dataDir": "Data Directory",
       "dataDirDesc": "Storage location for accounts and configuration files.",
-      "dataDirPending": "After restarting, Cockpit Tools will read data from {{path}}.",
-      "dataDirPendingDefault": "After restarting, Cockpit Tools will use the default directory.",
+      "dataDirPending": "After restarting, AIFast Link will read data from {{path}}.",
+      "dataDirPendingDefault": "After restarting, AIFast Link will use the default directory.",
       "dataDirEnvironment": "The current launch uses the directory specified by COCKPIT_TOOLS_DATA_DIR.",
       "topRightAdVisible": "Show top promo",
       "topRightAdVisibleDesc": "Hide the top promo slot in the app. The Sponsors page is not affected.",
@@ -1670,7 +1670,7 @@
       "codexSyncWsl": "Sync Codex to WSL",
       "codexSyncWslDesc": "After switching the default Codex account, also write auth.json and config.toml to the WSL Codex directory.",
       "codexAppUiInjection": "Show API Service quota",
-      "codexAppUiInjectionDesc": "Codex instances bound to API Service show the selected model’s quota (GPT 5-hour/weekly quotas, DeepSeek balance or Grok quota), current-chat output speed and cache hit rate in the composer toolbar. The dialog includes quotas, chat metrics and API Service statistics. Switch request records between the current chat and the entire service, load more or refresh. Metrics show — when chat linkage or valid timing is unavailable. Keep Cockpit Tools running in the background; quota updates require a network connection.",
+      "codexAppUiInjectionDesc": "Codex instances bound to API Service show the selected model’s quota (GPT 5-hour/weekly quotas, DeepSeek balance or Grok quota), current-chat output speed and cache hit rate in the composer toolbar. The dialog includes quotas, chat metrics and API Service statistics. Switch request records between the current chat and the entire service, load more or refresh. Metrics show — when chat linkage or valid timing is unavailable. Keep AIFast Link running in the background; quota updates require a network connection.",
       "codexAppUiInjectionPoolLabel": "Accounts",
       "codexAppUiInjectionWeeklyLabel": "Week",
       "codexAppUiInjectionFiveHourLabel": "5h",
@@ -1861,7 +1861,7 @@
       "tokenKeeper": "Auth keep-alive",
       "tokenKeeperDesc": "Refresh account tokens in small batches only when authorization is close to expiry, reducing background request pressure for large account sets.",
       "autoImportFromLocal": "Auto-import local accounts",
-      "autoImportFromLocalDesc": "When enabled, Cockpit Tools immediately scans local client logins and imports them, then keeps importing when the official client switches accounts. The system keychain may prompt once; choose Always Allow.",
+      "autoImportFromLocalDesc": "When enabled, AIFast Link immediately scans local client logins and imports them, then keeps importing when the official client switches accounts. The system keychain may prompt once; choose Always Allow.",
       "reducedMotion": "Reduce motion",
       "reducedMotionDesc": "Cut page fades, modal transitions, shadows, blur, and smooth scrolling; keep essential loading feedback",
       "autoImportFromLocalScanning": "Scanning local accounts… you can turn this off anytime",
@@ -1925,7 +1925,7 @@
         "quotaCompatDesc": "Text sending stays available in API Service and OAuth-linked API Key instances switched by Cockpit. Upstream usage and image limits remain in effect. This switch applies to manually configured OAuth + external API setups.",
         "configFailed": "Could not load or save settings: {{error}}",
         "nativePredictions": "Native next-step predictions (Tab)",
-        "nativePredictionsDesc": "On by default. Suggestions use your current conversation’s API provider and model and incur additional API usage. After changing this setting, restart the affected Codex instances and keep Cockpit Tools running."
+        "nativePredictionsDesc": "On by default. Suggestions use your current conversation’s API provider and model and incur additional API usage. After changing this setting, restart the affected Codex instances and keep AIFast Link running."
       },
       "menuBarQuotaLayout": "Quota layout",
       "menuBarQuotaLayoutDesc": "Horizontal single line uses larger text. Compact two-line shows the remaining quotas for both windows while taking up less menu bar space. With only one window, it falls back to horizontal single line.",
@@ -2167,7 +2167,7 @@
       }
     },
     "network": {
-      "apiTitle": "Antigravity Cockpit API",
+      "apiTitle": "AIFast Link API",
       "wsService": "WebSocket Service",
       "wsServiceDesc": "Allow external programs (e.g., VS Code extension) to connect",
       "preferredPort": "Preferred Port",
@@ -2207,7 +2207,7 @@
       "proxyUrlRequired": "Proxy URL cannot be empty when global proxy is enabled."
     },
     "about": {
-      "appName": "Cockpit Tools",
+      "appName": "AIFast Link",
       "slogan": "Professional Account Solution",
       "author": "Author",
       "wechat": "WeChat",
@@ -2235,7 +2235,10 @@
       "releaseHistorySectionChanged": "Changed",
       "releaseHistorySectionFixed": "Fixed",
       "releaseHistorySectionRemoved": "Removed",
-      "downloadThisVersion": "Download"
+      "downloadThisVersion": "Download",
+      "website": "Official Website",
+      "shop": "Card Shop",
+      "shopDesc": "Top-up Cards & Accounts"
     },
     "saveSettings": "Save Settings",
     "keysVault": {
@@ -3031,7 +3034,7 @@
     "stoppingApiService": "Stopping API service...",
     "stopApiServiceFailed": "Couldn't stop the API service. Disable it first and try again.",
     "stopApiServiceFailedContinue": "The API service did not stop cleanly. Restarting anyway...",
-    "installFailedTranslocated": "The app is running from a read-only location (macOS App Translocation), so the update cannot be installed. Quit Cockpit Tools, move it to the Applications folder in Finder, open it again, then retry the update."
+    "installFailedTranslocated": "The app is running from a read-only location (macOS App Translocation), so the update cannot be installed. Quit AIFast Link, move it to the Applications folder in Finder, open it again, then retry the update."
   },
   "closeDialog": {
     "minimizeWindow": "Minimize",
@@ -3605,11 +3608,11 @@
     },
     "exportFormat": {
       "label": "Export Format",
-      "cockpitTools": "Cockpit Tools",
+      "cockpitTools": "AIFast Link",
       "authJson": "auth.json",
       "sub2api": "sub2api",
       "cpa": "cpa",
-      "agentIdentityCpaUnsupported": "Agent Identity accounts cannot be exported as cpa. Choose Cockpit Tools or sub2api.",
+      "agentIdentityCpaUnsupported": "Agent Identity accounts cannot be exported as cpa. Choose AIFast Link or sub2api.",
       "agentIdentityPrivateKeyNotice": "This export contains an Agent Identity private key that can restore the account on another device. Protect it like a password.",
       "buildFailed": "Unable to create the export: the selected accounts include an unsupported type or incomplete credentials.",
       "downloadAll": "Download All",
@@ -3786,8 +3789,8 @@
       "testAuthFailed": "Service is reachable, but authentication failed: {{detail}}. Check the API service key or account sign-in state.",
       "testServiceUnavailable": "Service is reachable, but currently unavailable: {{detail}}. Check whether the service is enabled, the account collection is empty, or accounts are usable.",
       "gatewayErrors": {
-        "authUnavailable": "No account is currently schedulable; the account may be cooling down, unauthorized, or quota-limited. Check account status in the Cockpit Tools API Service page.",
-        "authNotFound": "No usable account is configured in the account pool. Add or enable an account in the Cockpit Tools API Service page.",
+        "authUnavailable": "No account is currently schedulable; the account may be cooling down, unauthorized, or quota-limited. Check account status in the AIFast Link API Service page.",
+        "authNotFound": "No usable account is configured in the account pool. Add or enable an account in the AIFast Link API Service page.",
         "accountConcurrencyExceeded": "Account concurrency limit reached. Try again later.",
         "providerRetryAfter": "The provider requested a pause. Try again in {{seconds}} seconds.",
         "audioInvalidRequest": "Invalid audio request: {{detail}}",
@@ -4155,7 +4158,7 @@
       },
       "providers": {
         "cockpit_api": {
-          "name": "Cockpit Api"
+          "name": "AIFast Link"
         },
         "openai_official": {
           "name": "OpenAI Official"
@@ -4251,7 +4254,7 @@
       }
     },
     "cockpitApi": {
-      "panelTitle": "Cockpit Api Service Panel",
+      "panelTitle": "AIFast Link Service Panel",
       "servicePanel": "Service Panel",
       "balance": "Balance",
       "requests": "Requests",
@@ -8324,7 +8327,7 @@
       "statusOn": "On",
       "statusOff": "Off",
       "connection": "Phones can still pair and communicate with the computer in real time when telemetry is off.",
-      "launchScope": "Telemetry settings apply to the default instance launched from Cockpit Tools.",
+      "launchScope": "Telemetry settings apply to the default instance launched from AIFast Link.",
       "restartPending": "Settings saved. Restart T3 Code to apply the telemetry changes.",
       "environmentBlocked": "Disabled by {{variable}}.",
       "policyBlocked": "Disabled by system policy.",
@@ -8505,7 +8508,7 @@
     },
     "planUnlinked": "Unlinked",
     "usagePending": "Awaiting sync",
-    "syncUnavailable": "Could not sync tunnel quota. Launch T3 Code from Cockpit Tools and sign in to this account.",
+    "syncUnavailable": "Could not sync tunnel quota. Launch T3 Code from AIFast Link and sign in to this account.",
     "pendingSyncIdentity": "Launch T3 Code to sync",
     "overview": {
       "setDefaultAccount": "Set as default",
@@ -9504,7 +9507,7 @@
     "apiKey": {
       "desc": "Save a Claude CLI API Key as a separate credential. Switching or launching Claude CLI writes provider env values into Claude Code settings.json and does not write Claude sign-in state.",
       "nameLabel": "Account name",
-      "namePlaceholder": "Optional, for example APIKEY.FUN",
+      "namePlaceholder": "Optional, for example AIFast Link",
       "keyLabel": "API Key",
       "placeholder": "Paste provider API Key",
       "hide": "Hide API Key",
@@ -9706,8 +9709,8 @@
     "desc": "Manage OpenCode Go/Zen API keys and filter by tier. Keys stay in local app data."
   },
   "chatgptPlan": {
-    "callbackReceived": "Authorization callback received. Return to Cockpit Tools to view the result.",
-    "callbackFailed": "The callback is invalid or authorization is incomplete. Return to Cockpit Tools and try again.",
+    "callbackReceived": "Authorization callback received. Return to AIFast Link to view the result.",
+    "callbackFailed": "The callback is invalid or authorization is incomplete. Return to AIFast Link and try again.",
     "title": "ChatGPT plan",
     "description": "Authorize your ChatGPT plan separately to power API Service requests.",
     "localStatsHint": "Request and token counts cover only calls through this API Service. Check plan usage in ChatGPT.",
@@ -9716,7 +9719,7 @@
     "manage": "Manage",
     "manageTitle": "Manage plan access",
     "connectTitle": "Official OpenAI authorization",
-    "consent": "Allow Cockpit Tools to use your ChatGPT plan for model requests. Manage usage and limits in ChatGPT settings.",
+    "consent": "Allow AIFast Link to use your ChatGPT plan for model requests. Manage usage and limits in ChatGPT settings.",
     "credentialsHint": "Plan credentials are saved separately on this device and renewed by API Service. Existing Codex sign-in and account switching stay unchanged.",
     "waiting": "Waiting for authorization in your browser…",
     "reopen": "Reopen",
@@ -10098,7 +10101,7 @@
     },
     "rebuildConfirm": {
       "title": "Full Rescan",
-      "message": "Clear Cockpit Tools local scan cache and re-read all Antigravity session files in read-only mode. Continue?"
+      "message": "Clear AIFast Link local scan cache and re-read all Antigravity session files in read-only mode. Continue?"
     },
     "status": {
       "scanning": "Scanning Antigravity session databases…",

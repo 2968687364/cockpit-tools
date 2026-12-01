@@ -244,9 +244,9 @@
             "relay@example.com".to_string(),
             "sk-test".to_string(),
             CodexApiProviderMode::Custom,
-            Some("https://api.apikey.fun/v1".to_string()),
+            Some("https://www.aifast.link/v1".to_string()),
             Some("apikey_fun".to_string()),
-            Some("APIKEY.FUN".to_string()),
+            Some("AIFast Link".to_string()),
             vec!["grok-4.5".to_string()],
         );
         account.api_wire_api = Some("responses".to_string());
@@ -275,9 +275,9 @@
             "relay@example.com".to_string(),
             "sk-test".to_string(),
             CodexApiProviderMode::Custom,
-            Some("https://api.apikey.fun/v1".to_string()),
+            Some("https://www.aifast.link/v1".to_string()),
             Some("apikey_fun".to_string()),
-            Some("APIKEY.FUN".to_string()),
+            Some("AIFast Link".to_string()),
             vec!["gpt-5.6-luna".to_string(), "gpt-5.6-sol".to_string()],
         );
         account.api_wire_api = Some("responses".to_string());

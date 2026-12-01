@@ -5,15 +5,10 @@ export function resolveCodexAccountCardSkin(baseUrl?: string | null): string {
     const url = new URL(baseUrl.trim());
     if (url.protocol !== 'https:' && url.protocol !== 'http:') return '';
     const hostname = url.hostname.toLowerCase().replace(/\.$/, '');
-    if (['apikey.fan', 'apikey.fun'].some(domain => hostname === domain || hostname.endsWith(`.${domain}`))) {
+    if (hostname === 'aifast.link' || hostname.endsWith('.aifast.link')) {
       return 'codex-card-skin-apikey-fun';
     }
-    if (hostname === 'ai.ahzm.top' || hostname.endsWith('.ai.ahzm.top')) {
-      return 'codex-card-skin-ahzm';
-    }
-    return hostname === 'yunmoor.com' || hostname.endsWith('.yunmoor.com')
-      ? 'codex-card-skin-yunmoor'
-      : '';
+    return '';
   } catch {
     return '';
   }

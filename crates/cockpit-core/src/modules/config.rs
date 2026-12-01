@@ -34,9 +34,9 @@ fn parse_persisted_enum<T: serde::de::DeserializeOwned>(value: String) -> Option
 }
 
 /// 默认 WebSocket 端口
-pub const DEFAULT_WS_PORT: u16 = 19528;
+pub const DEFAULT_WS_PORT: u16 = 19529;
 /// 默认网页查询服务端口
-pub const DEFAULT_REPORT_PORT: u16 = 18081;
+pub const DEFAULT_REPORT_PORT: u16 = 18082;
 
 /// 端口尝试范围（从配置端口开始，最多尝试 100 个）
 pub const PORT_RANGE: u16 = 100;

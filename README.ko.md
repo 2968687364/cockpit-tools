@@ -1,11 +1,11 @@
-# Cockpit Tools
+# AIFast Link
 
 [English](README.en.md) · [Portuguese (BR)](README.pt-br.md) · [简体中文](README.md) · 한국어
 
-[![GitHub stars](https://img.shields.io/github/stars/jlcodes99/cockpit-tools?style=flat&color=gold)](https://github.com/jlcodes99/cockpit-tools)
-[![GitHub downloads](https://img.shields.io/github/downloads/jlcodes99/cockpit-tools/total?style=flat&color=blue)](https://github.com/jlcodes99/cockpit-tools/releases)
-[![GitHub release](https://img.shields.io/github/v/release/jlcodes99/cockpit-tools?style=flat)](https://github.com/jlcodes99/cockpit-tools/releases)
-[![GitHub issues](https://img.shields.io/github/issues/jlcodes99/cockpit-tools)](https://github.com/jlcodes99/cockpit-tools/issues)
+[![GitHub stars](https://img.shields.io/github/stars/2968687364/cockpit-tools?style=flat&color=gold)](https://github.com/2968687364/cockpit-tools)
+[![GitHub downloads](https://img.shields.io/github/downloads/2968687364/cockpit-tools/total?style=flat&color=blue)](https://github.com/2968687364/cockpit-tools/releases)
+[![GitHub release](https://img.shields.io/github/v/release/2968687364/cockpit-tools?style=flat)](https://github.com/2968687364/cockpit-tools/releases)
+[![GitHub issues](https://img.shields.io/github/issues/2968687364/cockpit-tools)](https://github.com/2968687364/cockpit-tools/issues)
 
 **범용 AI IDE 계정 관리 도구**입니다. 현재 **Antigravity IDE**, **Codex**, **GitHub Copilot**, **Windsurf**, **Kiro**, **Cursor**, **Grok CLI**, **CodeBuddy**, **CodeBuddy CN**, **Qoder**, **Trae**, **TraeWork**, **Trae CN**, **TraeWork CN**, **Zed**, **ZCode**를 지원하며, 다중 계정·다중 인스턴스 병렬 실행을 제공합니다.
 
@@ -21,30 +21,14 @@
 
 ---
 
-## 스폰서
+## 서비스 안내
 
-<table>
-  <tr>
-    <td width="120" align="center">
-      <a href="https://apikey.fun/register?aff=COCKPIT">
-        <img src="src/assets/icons/apikey-fun.png" alt="APIKEY.FUN" width="72" />
-      </a>
-    </td>
-    <td>
-      <a href="https://apikey.fun/register?aff=COCKPIT"><strong>APIKEY.FUN</strong></a>은(는) 기업과 개인 개발자를 위해 안정적이고 효율적이며 저렴한 AI 모델 API 연동을 제공하는 전문 기업급 서비스입니다. Claude, OpenAI, Gemini 등 주요 인기 모델을 지원하며, 가격은 공식 가격의 7%까지 저렴합니다. 이 프로젝트의 <a href="https://apikey.fun/register?aff=COCKPIT"><strong>전용 링크</strong></a>로 가입하면 <strong>충전 시 5% 할인</strong>을 상시 받을 수 있습니다.
-    </td>
-  </tr>
-  <tr>
-    <td width="120" align="center">
-      <a href="https://roxybrowser.cn?code=0326VTDA">
-        <img src="src/assets/icons/roxybrowser.jpg" alt="RoxyBrowser" width="96" />
-      </a>
-    </td>
-    <td>
-      <a href="https://roxybrowser.cn?code=0326VTDA"><strong>RoxyBrowser</strong></a>는 다중 계정 운영과 AI 자동화 시나리오를 위한 지문 브라우저로, 독립적인 브라우저 지문 환경, Cookie / 저장소 격리, Roxy 네이티브 주거용 IP, 팀 협업, API / MCP 자동화를 지원합니다. AI 계정 매트릭스 관리, 계정 연관 위험 감소, 장기 사용 안정성 향상에 적합합니다. Cockpit <a href="https://roxybrowser.cn?code=0326VTDA"><strong>초대 링크</strong></a>로 가입 또는 구매하면 팬 할인 10%를 받을 수 있습니다.
-    </td>
-  </tr>
-</table>
+- **공식 웹사이트**: https://www.aifast.link
+- **중계 가입 링크**: https://www.aifast.link/sign-up?aff=Yn4q
+- **API Base URL**: `https://www.aifast.link/v1`
+- **카드 샵 (충전 카드 / 계정 자동 발송)**: https://wzyp.cn/shop/Z_z-ISGG
+
+AIFast Link는 코드 개발, 콘텐츠 제작, Q&A 및 자동화 워크플로를 위한 GPT 및 Claude 모델 API 액세스를 제공합니다.
 
 ---
 
@@ -87,7 +71,7 @@ Antigravity IDE 인스턴스를 여러 개 실행하고 서로 다른 계정을 
 - **전문화된 지원**: Codex에 최적화된 계정 관리 경험
 - **쿼터 표시**: Hourly 및 Weekly 쿼터 상태를 명확하게 표시
 - **플랜 식별**: 계정 Plan 유형(Basic, Plus, Team 등)을 자동으로 인식
-- **API 서비스**: 로컬 Codex API 서비스는 내장된 CLIProxyAPI sidecar가 구동합니다. Cockpit Tools는 계정 동기화, 설정 투영, 상태 및 사용량 통계를 담당하며, Base URL과 API Key, 사용자 조작 방식은 그대로 유지됩니다.
+- **API 서비스**: 로컬 Codex API 서비스는 내장된 CLIProxyAPI sidecar가 구동합니다. AIFast Link는 계정 동기화, 설정 투영, 상태 및 사용량 통계를 담당하며, Base URL과 API Key, 사용자 조작 방식은 그대로 유지됩니다.
 - **음성 프록싱**: 네이티브 Codex backend 실시간 라우트와 `/transcribe`를 지원하며, `/v1/audio/transcriptions`, `/v1/audio/translations`, `/v1/audio/speech` 및 `/v1` 없는 별칭도 지원합니다. OAuth 트랜스크리브는 ChatGPT backend를 사용합니다. 호환 엔드포인트는 `file`, `language`, JSON/텍스트 출력을 지원하며, `model`은 호환성용 필드이고 실제 모델은 backend가 선택합니다. 타임스탬프 자막, 스트리밍 트랜스크리브 등 그 밖의 오디오 작업에는 해당 API를 지원하는 API Key 제공자가 필요합니다. 네이티브 `/transcribe`는 multipart 필드를 그대로 유지하며, API Key 전달 방식은 요청에 모델이 없으면 `gpt-4o-mini-transcribe`를 기본값으로 사용합니다. 요청은 26 MiB와 2분으로 제한되며, 업로드된 오디오는 요청 스냅샷에서 제외됩니다. 로컬 게이트웨이로 실제 전송된 요청만 처리됩니다. 모델 제공자를 설정해도 공식 트랜스크리브 서비스를 계속 사용하는 클라이언트나 클라이언트 자체에서 제한한 마이크로를 여는 것은 허용되지 않습니다.
 
 > ![Codex Accounts](docs/images/codex_list.png)
@@ -280,17 +264,17 @@ ZCode 인스턴스를 Electron 사용자 데이터, 세션 데이터, ZCode 데�
 
 - **로컬 데스크톱 도구입니다**: 이 프로젝트 전용 클라우드 계정을 별도로 만들 필요가 없으며, 프로젝트가 운영하는 클라우드에 계정 목록을 저장하지도 않습니다.
 - **데이터는 주로 사용자의 컴퓨터에 저장됩니다**:
-  - `~/.cockpit_tools`: 플랫폼별 계정, 공용 설정, 로그, 백업, 인스턴스 설정. 개발 환경은 `~/.cockpit_tools_dev`를 사용하며, `COCKPIT_TOOLS_DATA_DIR`로 사용자 지정 디렉터리를 지정할 수 있습니다
+  - `~/.aifastlink`: 플랫폼별 계정, 공용 설정, 로그, 백업, 인스턴스 설정. 개발 환경은 `~/.aifastlink_dev`를 사용하며, `COCKPIT_TOOLS_DATA_DIR`로 사용자 지정 디렉터리를 지정할 수 있습니다
   - 기존 설치는 백그라운드에서 Unix 심볼릭 링크 또는 Windows 디렉터리 정션을 통해 `~/.antigravity_cockpit` / `~/.antigravity_cockpit_dev`에 새 이름의 호환 진입점을 자동 생성합니다. 수동 마이그레이션은 필요 없습니다. 기존 실제 디렉터리와 기존 인스턴스 경로는 그대로 유지되고, 두 진입점은 같은 데이터를 읽고 씁니다. 현재 세션은 기존 경로를 유지하며, 이후 실행부터 새 진입점을 사용합니다. 링크를 만들 수 없으면 기존 디렉터리를 계속 사용합니다. 새 이름과 기존 이름이 서로 다른 디렉터리를 가리키는 경우에도 기존 디렉터리를 유지하며, 자동으로 병합하거나 덮어쓰지 않습니다
-  - 관리되는 인스턴스는 기본적으로 공용 디렉터리의 `instances/<플랫폼>`에 위치합니다. Windows에서는 일부 플랫폼이 `%APPDATA%\.cockpit_tools\instances\<플랫폼>`을 사용하며, 기존 디렉터리에도 동일한 자동 호환이 적용됩니다. 사용자 지정 디렉터리는 그대로 유지됩니다
+  - 관리되는 인스턴스는 기본적으로 공용 디렉터리의 `instances/<플랫폼>`에 위치합니다. Windows에서는 일부 플랫폼이 `%APPDATA%\.aifastlink\instances\<플랫폼>`을 사용하며, 기존 디렉터리에도 동일한 자동 호환이 적용됩니다. 사용자 지정 디렉터리는 그대로 유지됩니다
   - `~/.codex`: Codex 공식 현재 로그인 `auth.json`
   - `~/.grok`: Grok CLI 공식 기본 인스턴스와 현재 로그인 `auth.json`
   - `~/.zcode/v2`: ZCode 공식 현재 로그인 암호화 자격 증명과 쿼터 캐시
-  - 시스템 애플리케이션 데이터 디렉터리의 `com.jlcodes.cockpit-tools`: 호스트 애플리케이션의 WebView 상태 등. 과거의 `com.antigravity.cockpit-tools` 디렉터리는 기존 데이터 가져오기에만 사용됩니다
+  - 시스템 애플리케이션 데이터 디렉터리의 `com.aifast.link`: 호스트 애플리케이션의 WebView 상태 등. 과거의 `com.antigravity.cockpit-tools` 디렉터리는 기존 데이터 가져오기에만 사용됩니다
 - **Grok CLI 자격 증명은 암호화되지 않습니다**: access token과 refresh token이 평문 JSON으로 로컬에 저장되며, 주로 운영체제 계정 격리와 로컬 파일 권한으로 보호됩니다. Unix 계열에서는 자격 증명 디렉터리를 `0700`, 자격 증명 파일을 `0600`으로 설정합니다. 마스킹된 내보내기에는 토큰이 포함되지 않아 로그인 백업으로 사용할 수 없습니다
-- **WebSocket는 기본적으로 로컬 전용입니다**: `127.0.0.1`에 바인딩되며 기본 포트는 `19528`입니다. 설정에서 끄거나 포트를 변경할 수 있습니다
+- **WebSocket는 기본적으로 로컬 전용입니다**: `127.0.0.1`에 바인딩되며 기본 포트는 `19529`입니다. 설정에서 끄거나 포트를 변경할 수 있습니다
 - **네트워크에 연결되는 시점**: OAuth 로그인, 토큰 갱신, 쿼터 조회, 업데이트 확인 등 공식 API 요청이 필요할 때입니다
-- **macOS 개인정보 권한 알림**: Cockpit Tools에서 Codex/agent를 시작한 뒤, agent가 실행한 shell 명령이 바탕화면·문서·다운로드·사진 같은 보호된 폴더에 접근하면 macOS가 "Cockpit Tools가 …에 접근하려고 합니다"와 같은 형태로 권한 요청을 표시할 수 있습니다. 해당 명령이 Cockpit Tools가 시작한 하위 프로세스이기 때문에 macOS가 권한 요청의 주체를 호스트 애플리케이션으로 귀속시키기 때문입니다. 이는 Cockpit Tools 본체가 해당 폴더를 직접 스캔한다는 뜻은 아닙니다. 현재 agent 작업과 실행될 명령을 신뢰하는 경우에만 허용하시고, 판단이 서면 거절하거나 프로젝트가 있는 일반 작업 디렉터리에서 먼저 실행하십시오
+- **macOS 개인정보 권한 알림**: AIFast Link에서 Codex/agent를 시작한 뒤, agent가 실행한 shell 명령이 바탕화면·문서·다운로드·사진 같은 보호된 폴더에 접근하면 macOS가 "AIFast Link가 …에 접근하려고 합니다"와 같은 형태로 권한 요청을 표시할 수 있습니다. 해당 명령이 AIFast Link가 시작한 하위 프로세스이기 때문에 macOS가 권한 요청의 주체를 호스트 애플리케이션으로 귀속시키기 때문입니다. 이는 AIFast Link 본체가 해당 폴더를 직접 스캔한다는 뜻은 아닙니다. 현재 agent 작업과 실행될 명령을 신뢰하는 경우에만 허용하시고, 판단이 서면 거절하거나 프로젝트가 있는 일반 작업 디렉터리에서 먼저 실행하십시오
 - **실용적인 안전 조언**:
   1. 플러그인 연동이 필요 없다면 WebSocket를 끄십시오.
   2. 사용자 디렉터리 전체를 그대로 공유하지 마십시오. 백업·공유 전에 토큰 파일은 마스킹하십시오.
@@ -347,12 +331,12 @@ ZCode 인스턴스를 Electron 사용자 데이터, 세션 데이터, ZCode 데�
 
 ### 옵션 A: 직접 다운로드 (권장)
 
-[GitHub Releases](https://github.com/jlcodes99/cockpit-tools/releases) 에서 사용 중인 시스템에 맞는 설치 패키지를 받으십시오:
+[GitHub Releases](https://github.com/2968687364/cockpit-tools/releases) 에서 사용 중인 시스템에 맞는 설치 패키지를 받으십시오:
 
 *   **macOS**: `.dmg` (Apple Silicon 및 Intel)
 *   **Windows**: `.msi`(권장), `.exe`, 또는 `x64-portable.zip`(압축 해제 후 바로 실행)
 
-Windows 휴대용 ZIP을 압축 해제한 뒤 포함된 `Cockpit Tools.exe`(또는 동명의 주 실행 파일)를 그대로 실행하십시오. Windows 10/11에 Microsoft Edge WebView2 Runtime이 필요합니다. 계정과 설정은 현재 Windows 사용자의 데이터 디렉터리에 저장되며 ZIP 폴더와 함께 이동하지 않습니다.
+Windows 휴대용 ZIP을 압축 해제한 뒤 포함된 `AIFast Link.exe`(또는 동명의 주 실행 파일)를 그대로 실행하십시오. Windows 10/11에 Microsoft Edge WebView2 Runtime이 필요합니다. 계정과 설정은 현재 Windows 사용자의 데이터 디렉터리에 저장되며 ZIP 폴더와 함께 이동하지 않습니다.
 *   **Linux**: `.deb` (Debian/Ubuntu), `.rpm` 또는 `.AppImage`
 
 ### 옵션 B: Homebrew로 설치 (macOS)
@@ -360,7 +344,7 @@ Windows 휴대용 ZIP을 압축 해제한 뒤 포함된 `Cockpit Tools.exe`(또�
 > Homebrew가 설치되어 있어야 합니다.
 
 ```bash
-brew tap jlcodes99/cockpit-tools https://github.com/jlcodes99/cockpit-tools
+brew tap 2968687364/cockpit-tools https://github.com/2968687364/cockpit-tools
 brew install --cask cockpit-tools
 ```
 
@@ -370,10 +354,10 @@ macOS에서 "앱이 손상되었습니다" 경고가 표시되면 `--no-quaranti
 brew install --cask --no-quarantine cockpit-tools
 ```
 
-Homebrew에서 이미 앱이 있다고 알린다면(예: `already an App at '/Applications/Cockpit Tools.app'`), 기존 앱을 삭제한 뒤 다시 설치하십시오:
+Homebrew에서 이미 앱이 있다고 알린다면(예: `already an App at '/Applications/AIFast Link.app'`), 기존 앱을 삭제한 뒤 다시 설치하십시오:
 
 ```bash
-rm -rf "/Applications/Cockpit Tools.app"
+rm -rf "/Applications/AIFast Link.app"
 brew install --cask cockpit-tools
 ```
 
@@ -391,7 +375,7 @@ macOS의 보안 메커니즘 때문에 App Store에서 내려받지 않은 앱�
 1.  **명령행 수정** (권장):
     터미널을 열고 다음 명령을 실행하십시오:
     ```bash
-    sudo xattr -rd com.apple.quarantine "/Applications/Cockpit Tools.app"
+    sudo xattr -rd com.apple.quarantine "/Applications/AIFast Link.app"
     ```
     > **참고**: 앱 이름을 변경했다면 명령의 경로도 함께 수정하십시오.
 
@@ -429,7 +413,7 @@ npm run tauri build
 
 ## Star History
 
-[![Star History Chart](https://api.star-history.com/svg?repos=jlcodes99/cockpit-tools&type=Date)](https://star-history.com/#jlcodes99/cockpit-tools&Date)
+[![Star History Chart](https://api.star-history.com/svg?repos=2968687364/cockpit-tools&type=Date)](https://star-history.com/#2968687364/cockpit-tools&Date)
 
 ---
 

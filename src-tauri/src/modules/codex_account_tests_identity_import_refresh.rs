@@ -1367,7 +1367,7 @@ fn profile_mutation_lock_allows_one_writer_and_rejects_the_concurrent_writer() {
         Ok(_) => panic!("concurrent writer must be rejected"),
         Err(error) => error,
     };
-    assert!(second.contains("另一个 Cockpit Tools 环境正在操作"));
+    assert!(second.contains("另一个 AIFast Link 环境正在操作"));
 
     drop(first);
     super::try_acquire_profile_mutation_lease(&profile, "test-after-release")

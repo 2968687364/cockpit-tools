@@ -67,7 +67,7 @@ fn authorize_url(
             ("code_challenge", challenge.as_str()),
         ]);
         if session.selected.is_none() {
-            query.append_pair("agent_name_hint", "Cockpit Tools");
+            query.append_pair("agent_name_hint", "AIFast Link");
         }
         if let Some(credentials) = credentials {
             query.append_pair("id_token_hint", &credentials.id_token);
@@ -479,7 +479,7 @@ fn callback_html(locale: &str, received: bool) -> String {
     };
     let text = crate::modules::i18n::translate(locale, key, &[]);
     format!(
-        "<!doctype html><html lang=\"{}\"><meta charset=utf-8><meta name=viewport content=\"width=device-width, initial-scale=1\"><title>Cockpit Tools</title><body><h1>Cockpit Tools</h1><p>{}</p></body></html>",
+        "<!doctype html><html lang=\"{}\"><meta charset=utf-8><meta name=viewport content=\"width=device-width, initial-scale=1\"><title>AIFast Link</title><body><h1>AIFast Link</h1><p>{}</p></body></html>",
         escape_html(locale),
         escape_html(&text),
     )
@@ -499,7 +499,7 @@ async fn respond(stream: &mut TcpStream, received: bool) {
         Ok(callback_html(locale, received))
     })
     .await
-    .unwrap_or_else(|_| "Cockpit Tools".to_string());
+    .unwrap_or_else(|_| "AIFast Link".to_string());
     let response = format!("HTTP/1.1 {}\r\nContent-Type: text/html; charset=utf-8\r\nContent-Length: {}\r\nCache-Control: no-store\r\nReferrer-Policy: no-referrer\r\nContent-Security-Policy: default-src 'none'\r\nConnection: close\r\n\r\n{}", if received { "200 OK" } else { "400 Bad Request" }, body.len(), body);
     let _ = tokio::time::timeout(
         Duration::from_secs(2),
@@ -811,7 +811,7 @@ mod tests {
         let url = url::Url::parse(&authorize_url(&session, host_id, None).unwrap()).unwrap();
         let query: HashMap<_, _> = url.query_pairs().into_owned().collect();
         assert_eq!(query["client_id"], DYNAMIC_CLIENT);
-        assert_eq!(query["agent_name_hint"], "Cockpit Tools");
+        assert_eq!(query["agent_name_hint"], "AIFast Link");
         assert_eq!(query["resource"], http::RESOURCE);
         assert_eq!(query["ext_agent_host_id"], format!("urn:uuid:{host_id}"));
         assert_eq!(query["redirect_uri"], session.redirect_uri);
@@ -919,11 +919,11 @@ mod tests {
     #[test]
     fn callback_page_explains_receipt_and_failure_in_the_selected_language() {
         let received = callback_html("zh-CN", true);
-        assert!(received.contains("授权回调已接收，请返回 Cockpit Tools 查看结果。"));
+        assert!(received.contains("授权回调已接收，请返回 AIFast Link 查看结果。"));
         assert!(!received.contains("✓"));
         let failed = callback_html("zh-CN", false);
-        assert!(failed.contains("回调无效或授权未完成，请返回 Cockpit Tools 重试。"));
-        assert!(callback_html("en-US", true).contains("Return to Cockpit Tools"));
+        assert!(failed.contains("回调无效或授权未完成，请返回 AIFast Link 重试。"));
+        assert!(callback_html("en-US", true).contains("Return to AIFast Link"));
     }
 
     #[test]

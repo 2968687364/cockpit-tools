@@ -18,7 +18,7 @@
     "desktopPermissionTurbo": "تلقائي بالكامل",
     "desktopQuotaCapsule": "مؤشر الحصة",
     "restoreDesktopDefaults": "استعادة إعدادات العميل",
-    "desktopSettingsHint": "يُطبَّق التخطيط والأذونات المحلية عند تشغيل Antigravity من Cockpit Tools.",
+    "desktopSettingsHint": "يُطبَّق التخطيط والأذونات المحلية عند تشغيل Antigravity من AIFast Link.",
     "desktopLanguageChinese": "الصينية المبسطة",
     "initializeTitle": "يحتاج Antigravity IDE إلى التهيئة",
     "initializeThenSwitch": "افتح IDE مرة واحدة لتتمكّن من تبديل الحساب.",
@@ -217,14 +217,14 @@
     "commonSettings": "إعدادات شائعة",
     "automation": {
       "invalidPlatform": "منصة حساب غير معروفة. شغّل cockpit-cli account platforms لعرض المعرّفات المدعومة.",
-      "hostUnavailable": "شغّل تطبيق Cockpit Tools لسطح المكتب باستخدام مجلد البيانات هذا، ثم أعد المحاولة.",
-      "responseTimeout": "لم يُرجع Cockpit Tools نتيجة في الوقت المحدد. تحقّق من الحالة الحالية قبل تكرار التغيير.",
+      "hostUnavailable": "شغّل تطبيق AIFast Link لسطح المكتب باستخدام مجلد البيانات هذا، ثم أعد المحاولة.",
+      "responseTimeout": "لم يُرجع AIFast Link نتيجة في الوقت المحدد. تحقّق من الحالة الحالية قبل تكرار التغيير.",
       "versionMismatch": "إصدار بروتوكول أتمتة الحسابات مختلف بين CLI وتطبيق سطح المكتب. حدّثهما معًا.",
       "unauthorized": "تعذّرت مصادقة طلب أتمتة الحسابات المحلي.",
       "invalidAccountId": "استخدم معرّف حساب من المنصة المختارة أو قائمة أعضاء خدمة API.",
       "accountNotFound": "لم يُعثر على الحساب في المنصة المختارة.",
-      "operationFailed": "تعذّر على Cockpit Tools إكمال العملية. راجع سجلات التطبيق.",
-      "appPathMissing": "اضبط مسار العميل في Cockpit Tools ثم أعد محاولة التبديل.",
+      "operationFailed": "تعذّر على AIFast Link إكمال العملية. راجع سجلات التطبيق.",
+      "appPathMissing": "اضبط مسار العميل في AIFast Link ثم أعد محاولة التبديل.",
       "appPathMissingAfterSwitch": "تم تبديل الحساب. اضبط مسار العميل قبل تشغيله.",
       "switchBusy": "يجري تبديل حساب لهذا العميل بالفعل. أعد المحاولة بعد اكتماله.",
       "quotaUnsupported": "لا يدعم هذا النوع من الحسابات تحديث الحصة مباشرةً بهذا الأمر. اعرض الحصة المحفوظة دون --refresh.",
@@ -256,7 +256,7 @@
     "apiBudget": {
       "sharedPool": "الحصة المشتركة",
       "keyScope": "هذا المفتاح",
-      "upgradeRequired": "حدّث Cockpit Tools على حاسوب البوابة لعرض الإحصاءات وسجل الطلبات.",
+      "upgradeRequired": "حدّث AIFast Link على حاسوب البوابة لعرض الإحصاءات وسجل الطلبات.",
       "gatewayName": "بوابة Cockpit",
       "accountingNote": "لا تتغير الخصومات المسجلة عند إعادة حساب الأسعار؛ وقد تختلف التقديرات. تُعاد الميزانيات حسب UTC.",
       "preparing": "يجري إعداد الإحصاءات السابقة في الخلفية. أعد المحاولة لاحقًا.",
@@ -333,7 +333,7 @@
       "waiting": "بانتظار سجلات استخدام المحادثة",
       "refreshFailed": "تعذر تحديث الحصة. تم الاحتفاظ بالنتائج السابقة. أعد المحاولة.",
       "refreshPartial": "تعذر تحديث حصص بعض الحسابات. تم الاحتفاظ بالنتائج المتاحة.",
-      "hostUnavailable": "Cockpit Tools غير متصل. تم إيقاف التحديث مؤقتًا.",
+      "hostUnavailable": "AIFast Link غير متصل. تم إيقاف التحديث مؤقتًا.",
       "refreshing": "جارٍ التحديث…",
       "recent": "السجلات الأخيرة",
       "recentAccount": "آخر حساب مستخدم",
@@ -782,7 +782,7 @@
       "desc": "تُثبَّت هذه المنطقة في أعلى يمين جميع الصفحات لعرض الحملات أو إعلانات العلامة التجارية.",
       "action": "عرض التفاصيل"
     },
-    "appName": "Cockpit Tools​",
+    "appName": "AIFast Link​",
     "collapse": "طي",
     "confirmDelete": "تأكيد الحذف",
     "confirmDeleteTag": "تأكيد حذف الوسم",
@@ -862,7 +862,7 @@
       "backToCurrent": "رجوع",
       "switchToThisAccount": "تبديل",
       "openDetails": "فتح التفاصيل",
-      "openCockpitTools": "فتح Cockpit Tools"
+      "openCockpitTools": "فتح AIFast Link"
     },
     "empty": {
       "title": "لا توجد حسابات",
@@ -933,12 +933,12 @@
   },
   "sponsors": {
     "pageTitle": "الرعاة",
-    "pageDesc": "شكرًا للرعاة التاليين على دعم Cockpit Tools.",
+    "pageDesc": "شكرًا للرعاة التاليين على دعم AIFast Link.",
     "loading": "جارٍ تحميل الرعاة...",
     "emptyTitle": "لا يوجد رعاة حاليًا",
     "emptyDesc": "وحدة الرعاة البعيدة معطّلة حاليًا.",
     "listAriaLabel": "قائمة الرعاة",
-    "defaultDescription": "شكرًا لدعم Cockpit Tools.",
+    "defaultDescription": "شكرًا لدعم AIFast Link.",
     "openSponsor": "فتح"
   },
   "platformLayout": {
@@ -1188,12 +1188,12 @@
         "summary": "تستخدم النماذج بدون بادئة الاشتراك الحالي؛ وتتم إعادة توجيه النماذج ذات البادئة مثل cpa/gpt-5.6-sol إلى واجهة برمجة تطبيقات تابعة لجهة خارجية. يعتمد كلاهما على خدمة التوجيه المحلية.",
         "rowSummary": "تستخدم النماذج بدون بادئة الاشتراك الحالي؛ وتتم إعادة توجيه النماذج ذات البادئة مثل cpa/gpt-5.6-sol إلى واجهة برمجة تطبيقات تابعة لجهة خارجية. يعتمد كلاهما على خدمة التوجيه المحلية.",
         "confirmEnableTitle": "هل تريد تمكين توجيه واجهة برمجة تطبيقات الطرف الثالث؟",
-        "confirmEnableMessage": "سيتم توجيه طلبات نموذج Codex عبر خدمة Cockpit Tools المحلية. إذا كانت الخدمة لا تعمل، فقد لا تتوفر نماذج الاشتراك ونماذج الطرف الثالث.\n\nهل تريد تمكين التوجيه؟",
+        "confirmEnableMessage": "سيتم توجيه طلبات نموذج Codex عبر خدمة AIFast Link المحلية. إذا كانت الخدمة لا تعمل، فقد لا تتوفر نماذج الاشتراك ونماذج الطرف الثالث.\n\nهل تريد تمكين التوجيه؟",
         "confirmEnableAction": "تمكين",
         "confirmDisableTitle": "هل تريد تعطيل توجيه واجهة برمجة تطبيقات الطرف الثالث؟",
         "confirmDisableMessage": "بعد سريان هذا التغيير، سيتم إيقاف البوابة المحلية، واستعادة الوصول المباشر للاشتراك الرسمي، ولن تتوفر نماذج الطرف الثالث.\n\nهل تريد تعطيل التوجيه؟",
         "confirmDisableAction": "تعطيل",
-        "modalTip": "تمر نماذج الاشتراك والطرف الثالث عبر خدمة التوجيه المحلية. يرجى إبقاء Cockpit Tools قيد التشغيل في الخلفية. تستعيد الخدمة عملها تلقائيًا وتتراجع إلى التكوين الرسمي بعد حالات الفشل المتكررة.",
+        "modalTip": "تمر نماذج الاشتراك والطرف الثالث عبر خدمة التوجيه المحلية. يرجى إبقاء AIFast Link قيد التشغيل في الخلفية. تستعيد الخدمة عملها تلقائيًا وتتراجع إلى التكوين الرسمي بعد حالات الفشل المتكررة.",
         "modelRequired": "يجب أن يتضمن كل مسار واجهة برمجة تطبيقات مُمكّن نموذجًا واحدًا على الأقل.",
         "runningSaveTitle": "متى يجب أن يسري تكوين التوجيه؟",
         "runningSaveMessage": "نسخة Codex هذه قيد التشغيل حاليًا. سيؤدي استبدال الخدمة المحلية الآن إلى مقاطعة المحادثة الحالية.\n\nاختر «حفظ وإعادة تشغيل Codex» للتطبيق الآن، أو «حفظ لوقت لاحق» للاحتفاظ بالجلسة الحالية دون تغيير.",
@@ -1363,7 +1363,7 @@
       "platform": "المنصة"
     },
     "title": "إعدادات التطبيق",
-    "subtitle": "قم بتخصيص تجربة Antigravity Cockpit Tools الخاصة بك.",
+    "subtitle": "قم بتخصيص تجربة AIFast Link الخاصة بك.",
     "tabs": {
       "general": "عام",
       "network": "خدمات الشبكة",
@@ -1435,8 +1435,8 @@
       "floatingCardShowNowAction": "إظهار البطاقة العائمة",
       "dataDir": "مجلد البيانات",
       "dataDirDesc": "موقع تخزين الحسابات وملفات التكوين.",
-      "dataDirPending": "بعد إعادة التشغيل، سيقرأ Cockpit Tools البيانات من {{path}}.",
-      "dataDirPendingDefault": "بعد إعادة التشغيل، سيستخدم Cockpit Tools المجلد الافتراضي.",
+      "dataDirPending": "بعد إعادة التشغيل، سيقرأ AIFast Link البيانات من {{path}}.",
+      "dataDirPendingDefault": "بعد إعادة التشغيل، سيستخدم AIFast Link المجلد الافتراضي.",
       "dataDirEnvironment": "يستخدم التشغيل الحالي المجلد المحدد بواسطة COCKPIT_TOOLS_DATA_DIR.",
       "topRightAdVisible": "إظهار الترويج العلوي",
       "topRightAdVisibleDesc": "إخفاء موضع الترويج العلوي داخل التطبيق. لا تتأثر صفحة الرعاة.",
@@ -1457,7 +1457,7 @@
       "codexSyncWsl": "مزامنة Codex مع WSL",
       "codexSyncWslDesc": "بعد تبديل حساب Codex الافتراضي، تتم كتابة auth.json و config.toml أيضًا إلى مجلد إعدادات Codex في WSL.",
       "codexAppUiInjection": "عرض حصة خدمة API",
-      "codexAppUiInjectionDesc": "يعرض الشريط السفلي لحقل الإدخال في Codex المرتبط بخدمة API حصة النموذج المحدد (حصص GPT لخمس ساعات وللأسبوع، أو رصيد DeepSeek، أو حصة Grok)، مع سرعة الإخراج ونسبة إصابة الذاكرة المؤقتة للمحادثة الحالية. يتضمن مربع الحوار الحصص ومقاييس المحادثة وإحصاءات خدمة API. يمكن التبديل بين طلبات المحادثة الحالية والخدمة كاملة، وتحميل المزيد أو تحديث البيانات. عند تعذّر تأكيد الارتباط بالمحادثة أو توفر قياس زمني صالح، تعرض المقاييس المعنية —. أبقِ Cockpit Tools قيد التشغيل في الخلفية؛ تحديث الحصص يتطلب اتصالاً بالشبكة.",
+      "codexAppUiInjectionDesc": "يعرض الشريط السفلي لحقل الإدخال في Codex المرتبط بخدمة API حصة النموذج المحدد (حصص GPT لخمس ساعات وللأسبوع، أو رصيد DeepSeek، أو حصة Grok)، مع سرعة الإخراج ونسبة إصابة الذاكرة المؤقتة للمحادثة الحالية. يتضمن مربع الحوار الحصص ومقاييس المحادثة وإحصاءات خدمة API. يمكن التبديل بين طلبات المحادثة الحالية والخدمة كاملة، وتحميل المزيد أو تحديث البيانات. عند تعذّر تأكيد الارتباط بالمحادثة أو توفر قياس زمني صالح، تعرض المقاييس المعنية —. أبقِ AIFast Link قيد التشغيل في الخلفية؛ تحديث الحصص يتطلب اتصالاً بالشبكة.",
       "codexAppUiInjectionPoolLabel": "الحسابات",
       "codexAppUiInjectionWeeklyLabel": "أسبوع",
       "codexAppUiInjectionFiveHourLabel": "5 س",
@@ -1578,7 +1578,7 @@
       "sideNavLayoutClassic": "التخطيط الكلاسيكي",
       "antigravityDualSwitchNoRestart": "تبديل ثنائي بدون إعادة تشغيل",
       "antigravityDualSwitchNoRestartDesc": "عند تبديل الحساب، يتم تنفيذ كتابة بيانات الحساب محليًا والتبديل السلس عبر الإضافة في تدفق واحد، دون إعادة تشغيل Antigravity IDE.",
-      "appAutoLaunch": "تشغيل Cockpit Tools عند تسجيل الدخول",
+      "appAutoLaunch": "تشغيل AIFast Link عند تسجيل الدخول",
       "appAutoLaunchDesc": "تشغيل بعد تسجيل الدخول. إذا ظهر خطأ PowerShell عند إقلاع Windows فعطّله.",
       "startupWakeupDisabled": "معطل",
       "startupWakeupImmediate": "تنبيه فوري",
@@ -1724,7 +1724,7 @@
         "quotaCompatDesc": "يظل إرسال النص متاحًا في مثيلات خدمة API ومثيلات مفتاح API المرتبط بـ OAuth التي يبدّلها Cockpit. تبقى حدود الاستخدام لدى المزوّد وحدود الصور سارية. يخص هذا المفتاح إعدادات OAuth مع API خارجية المضبوطة يدويًا.",
         "configFailed": "تعذرت قراءة الإعدادات أو حفظها: {{error}}",
         "nativePredictions": "توقعات الخطوة التالية الأصلية (Tab)",
-        "nativePredictionsDesc": "مفعّل افتراضيًا. تستخدم الاقتراحات مزوّد API ونموذج المحادثة الحالية وتزيد استهلاك API. بعد تغيير الإعداد، أعد تشغيل مثيلات Codex المعنية وأبقِ Cockpit Tools قيد التشغيل."
+        "nativePredictionsDesc": "مفعّل افتراضيًا. تستخدم الاقتراحات مزوّد API ونموذج المحادثة الحالية وتزيد استهلاك API. بعد تغيير الإعداد، أعد تشغيل مثيلات Codex المعنية وأبقِ AIFast Link قيد التشغيل."
       },
       "timeDisplayMode": "عرض الوقت",
       "timeDisplayModeDesc": "الوقت المعروض في بطاقات الحسابات وقوائمها. الافتراضي هو وقت تبديل الحساب",
@@ -1749,7 +1749,7 @@
       "qoderCnAutoRefresh": "تحديث تلقائي لحصة Qoder CN"
     },
     "network": {
-      "apiTitle": "واجهة برمجة تطبيقات قمرة القيادة المضادة للجاذبية",
+      "apiTitle": "AIFast Link API",
       "wsService": "خدمة WebSocket",
       "wsServiceDesc": "يسمح للبرامج الخارجية (مثل ملحق VS Code) بالاتصال والتحكم",
       "preferredPort": "المنفذ المفضل",
@@ -1789,7 +1789,7 @@
       "proxyUrlRequired": "لا يمكن أن يكون عنوان الوكيل فارغًا عند تفعيل الوكيل العام."
     },
     "about": {
-      "appName": "Cockpit Tools​",
+      "appName": "AIFast Link​",
       "slogan": "حل احترافي لإدارة الحسابات",
       "author": "المؤلف الرئيسي",
       "wechat": "حساب WeChat الرسمي",
@@ -1817,7 +1817,10 @@
       "releaseHistorySectionChanged": "تغيرت",
       "releaseHistorySectionFixed": "مُثَبَّت",
       "releaseHistorySectionRemoved": "تمت الإزالة",
-      "downloadThisVersion": "تحميل"
+      "downloadThisVersion": "تحميل",
+      "website": "الموقع الرسمي",
+      "shop": "متجر البطاقات",
+      "shopDesc": "بطاقات شحن وحسابات جاهزة"
     },
     "saveSettings": "حفظ الإعدادات",
     "transfer": {
@@ -2833,7 +2836,7 @@
     "stopApiServiceFailedContinue": "لم تتوقف خدمة API بشكل صحيح. ستتم متابعة إعادة التشغيل...",
     "skipThisVersion": "تخطي هذا الإصدار",
     "skipFailed": "تعذر تخطي هذا التحديث: {{error}}",
-    "installFailedTranslocated": "يعمل التطبيق من موقع للقراءة فقط (macOS App Translocation)، لذا لا يمكن تثبيت التحديث. أغلق Cockpit Tools، وانقله إلى مجلد التطبيقات في Finder، ثم افتحه مجددًا وأعد محاولة التحديث."
+    "installFailedTranslocated": "يعمل التطبيق من موقع للقراءة فقط (macOS App Translocation)، لذا لا يمكن تثبيت التحديث. أغلق AIFast Link، وانقله إلى مجلد التطبيقات في Finder، ثم افتحه مجددًا وأعد محاولة التحديث."
   },
   "closeDialog": {
     "minimizeWindow": "تصغير",
@@ -3339,11 +3342,11 @@
     },
     "exportFormat": {
       "label": "تنسيق التصدير",
-      "cockpitTools": "Cockpit Tools​",
+      "cockpitTools": "AIFast Link​",
       "authJson": "auth.json الرسمي",
       "sub2api": "تنسيق sub2api",
       "cpa": "تنسيق cpa",
-      "agentIdentityCpaUnsupported": "لا يمكن تصدير حسابات Agent Identity بتنسيق cpa. استخدم Cockpit Tools أو sub2api.",
+      "agentIdentityCpaUnsupported": "لا يمكن تصدير حسابات Agent Identity بتنسيق cpa. استخدم AIFast Link أو sub2api.",
       "agentIdentityPrivateKeyNotice": "يتضمن هذا التصدير مفتاح Agent Identity خاصًا يمكن استخدامه لاستعادة الحساب على جهاز آخر. احفظه كما تحفظ كلمة المرور.",
       "buildFailed": "تعذر إنشاء التصدير: تتضمن الحسابات المحددة نوعًا غير مدعوم أو بيانات اعتماد غير مكتملة.",
       "downloadAll": "تنزيل الكل",
@@ -3427,8 +3430,8 @@
       "testAuthFailed": "الخدمة قابلة للوصول، لكن المصادقة فشلت: {{detail}}. تحقق من مفتاح خدمة API أو حالة تسجيل الدخول للحساب.",
       "testServiceUnavailable": "الخدمة قابلة للوصول، لكنها غير متاحة حاليًا: {{detail}}. تحقق من تفعيل الخدمة، أو من أن مجموعة الحسابات ليست فارغة، أو من صلاحية الحسابات.",
       "gatewayErrors": {
-        "authUnavailable": "لا يوجد حاليًا حساب قابل للتوجيه. قد يكون الحساب في فترة تهدئة أو بلا مصادقة أو مقيّدًا بالحصّة. تحقّق من حالته في خدمة API داخل Cockpit Tools.",
-        "authNotFound": "لا يوجد حساب صالح مُعدّ في مجموعة الحسابات. أضف حسابًا أو فعّله في خدمة API داخل Cockpit Tools.",
+        "authUnavailable": "لا يوجد حاليًا حساب قابل للتوجيه. قد يكون الحساب في فترة تهدئة أو بلا مصادقة أو مقيّدًا بالحصّة. تحقّق من حالته في خدمة API داخل AIFast Link.",
+        "authNotFound": "لا يوجد حساب صالح مُعدّ في مجموعة الحسابات. أضف حسابًا أو فعّله في خدمة API داخل AIFast Link.",
         "accountConcurrencyExceeded": "تم بلوغ حد الطلبات المتزامنة للحساب. حاول لاحقًا.",
         "providerRetryAfter": "طلب المزوّد إيقاف الطلبات مؤقتًا. أعد المحاولة بعد {{seconds}} ثانية.",
         "audioInvalidRequest": "طلب صوت غير صالح: {{detail}}",
@@ -4632,7 +4635,7 @@
           "name": "SiliconFlow​"
         },
         "cockpit_api": {
-          "name": "Cockpit Api​"
+          "name": "AIFast Link"
         }
       },
       "oauthBinding": {
@@ -5211,7 +5214,7 @@
       "saveFailed": "فشل حفظ ملاحظة الحساب: {{error}}"
     },
     "cockpitApi": {
-      "panelTitle": "لوحة خدمة Cockpit Api",
+      "panelTitle": "لوحة خدمة AIFast Link",
       "servicePanel": "لوحة الخدمة",
       "balance": "الرصيد",
       "requests": "الطلبات",
@@ -8895,7 +8898,7 @@
   },
   "relay": {
     "pageTitle": "ترحيل حصري",
-    "pageDesc": "خدمة API شريكة لمستخدمي Cockpit Tools ويمكن استخدامها مع حسابات Codex API Key.",
+    "pageDesc": "خدمة API شريكة لمستخدمي AIFast Link ويمكن استخدامها مع حسابات Codex API Key.",
     "loading": "جارٍ تحميل الترحيل...",
     "emptyTitle": "الترحيل غير مفعّل",
     "emptyDesc": "لم تفعّل الإعدادات البعيدة خدمة الترحيل الحصرية.",
@@ -8924,16 +8927,16 @@
   },
   "apiKeyFun": {
     "eyebrow": "وسيط",
-    "title": "ترحيل APIKEY.FUN",
-    "description": "وسيط Cockpit الشريك الرسمي يوفر وصولًا مستقرًا ومفتوحًا وعالي الكفاءة من حيث التكلفة إلى واجهات API للنماذج الكبيرة. يدعم نماذج رئيسية مثل Claude وChatGPT وGrok وGemini وZhipu GLM وKimi وDeepSeek، وهو مناسب للتكوين الموحد في Codex وGemini CLI وClaude Code وأدوات التطوير الأخرى. عند التسجيل عبر رابط Cockpit الحصري، يمكنك الحصول على خصم دائم يصل إلى 5% على عمليات الشحن.",
+    "title": "AIFast Link",
+    "description": "يوفر AIFast Link وصولاً إلى واجهات برمجة نماذج GPT وClaude لتطوير البرمجيات وإنشاء المحتوى والأتمتة، مع توافق مع بروتوكول OpenAI للاستخدام في Codex وClaude Code وGemini CLI.",
     "register": "رابط تسجيل حصري",
     "docs": "الوثائق الرسمية",
     "viewNow": "اعرض الآن",
     "queryTitle": "حصة المفتاح",
-    "queryDesc": "أدخل API Key من APIKEY.FUN لفحص الحصة تلقائيًا.",
+    "queryDesc": "أدخل API Key من AIFast Link لفحص الحصة تلقائيًا.",
     "keyNotSet": "لم يتم إدخال مفتاح",
     "apiKeyLabel": "مفتاح API",
-    "apiKeyPlaceholder": "الصق API Key الذي أنشأته في لوحة APIKEY.FUN",
+    "apiKeyPlaceholder": "الصق API Key الذي أنشأته في لوحة AIFast Link",
     "hideKey": "إخفاء",
     "showKey": "إظهار",
     "endpointLabel": "نقطة الوصول",
@@ -8944,7 +8947,7 @@
     "saving": "جارٍ الكتابة",
     "saveSuccess": "تمت الكتابة إلى Codex Provider: {{name}}",
     "toolsTitle": "كتابة إعدادات العميل",
-    "toolsDesc": "يكتب ملفات إعدادات العميل المحلية مباشرة وفق وثائق APIKEY.FUN وبنية ملفات CC Switch.",
+    "toolsDesc": "يكتب ملفات إعدادات العميل المحلية مباشرة وفق وثائق AIFast Link وبنية ملفات CC Switch.",
     "endpoint": {
       "global": "مسار عالمي",
       "globalDesc": "API Base الرسمي الافتراضي لمعظم بيئات الشبكة.",
@@ -9058,8 +9061,8 @@
       "addToGeminiCliFailed": "فشل الإضافة إلى Gemini CLI: {{error}}"
     },
     "prefill": {
-      "codexReady": "تم ملء إعدادات APIKEY.FUN. راجعها قبل إضافتها إلى Codex.",
-      "claudeDesktopReady": "تمت تعبئة إعدادات APIKEY.FUN. أكّد الإضافة إلى Claude."
+      "codexReady": "تم ملء إعدادات AIFast Link. راجعها قبل إضافتها إلى Codex.",
+      "claudeDesktopReady": "تمت تعبئة إعدادات AIFast Link. أكّد الإضافة إلى Claude."
     },
     "copyKey": "Copy Key​",
     "clearKey": "Clear input​",
@@ -9077,7 +9080,7 @@
       "title": "استخدام مفتاح API",
       "family": "المجموعة",
       "platform": "النظام الحالي",
-      "unsupportedGroup": "لا يتوفر في Cockpit Tools حاليًا قالب إعداد للعميل يدعم واجهة APIKEY.FUN ‏{{family}}. يمكنك الإعداد يدويًا في عميل يدعم هذه الواجهة."
+      "unsupportedGroup": "لا يتوفر في AIFast Link حاليًا قالب إعداد للعميل يدعم واجهة AIFast Link ‏{{family}}. يمكنك الإعداد يدويًا في عميل يدعم هذه الواجهة."
     },
     "campaign": {
       "badge": "١١.١١",
@@ -9267,7 +9270,7 @@
     "apiKey": {
       "desc": "احفظ API Key الخاص بـ Claude CLI كبيانات اعتماد مستقلة. عند التبديل أو تشغيل CLI تُكتب قيم env الخاصة بالمزود في Claude Code settings.json ولا تُكتب حالة تسجيل دخول Claude.",
       "nameLabel": "اسم الحساب",
-      "namePlaceholder": "اختياري، مثل APIKEY.FUN",
+      "namePlaceholder": "اختياري، مثل AIFast Link",
       "keyLabel": "مفتاح API",
       "placeholder": "الصق API Key للمزوّد",
       "hide": "إخفاء API Key",
@@ -9478,8 +9481,8 @@
     "desc": "إدارة مفاتيح OpenCode Go/Zen والتصفية حسب المستوى."
   },
   "chatgptPlan": {
-    "callbackReceived": "تم استلام ردّ التفويض. ارجع إلى Cockpit Tools للاطلاع على النتيجة.",
-    "callbackFailed": "ردّ التفويض غير صالح أو لم يكتمل التفويض. ارجع إلى Cockpit Tools وحاول مجددًا.",
+    "callbackReceived": "تم استلام ردّ التفويض. ارجع إلى AIFast Link للاطلاع على النتيجة.",
+    "callbackFailed": "ردّ التفويض غير صالح أو لم يكتمل التفويض. ارجع إلى AIFast Link وحاول مجددًا.",
     "title": "خطة ChatGPT",
     "description": "امنح إذنًا مستقلًا لخطة ChatGPT لاستخدامها في طلبات خدمة API.",
     "localStatsHint": "تشمل أعداد الطلبات والرموز المكالمات عبر خدمة API هذه فقط. راجع استخدام الخطة في ChatGPT.",
@@ -9488,7 +9491,7 @@
     "manage": "إدارة",
     "manageTitle": "إدارة إذن الخطة",
     "connectTitle": "تفويض OpenAI الرسمي",
-    "consent": "اسمح لتطبيق Cockpit Tools باستخدام خطة ChatGPT لإرسال طلبات النماذج. يمكنك إدارة الاستخدام والحدود من إعدادات ChatGPT.",
+    "consent": "اسمح لتطبيق AIFast Link باستخدام خطة ChatGPT لإرسال طلبات النماذج. يمكنك إدارة الاستخدام والحدود من إعدادات ChatGPT.",
     "credentialsHint": "تُحفظ بيانات اعتماد الخطة بشكل منفصل على هذا الجهاز وتجددها خدمة API تلقائيًا. يبقى تسجيل الدخول إلى Codex وتبديل الحسابات كما هو.",
     "waiting": "بانتظار إكمال التفويض في المتصفح…",
     "reopen": "فتح مجددًا",
@@ -9870,7 +9873,7 @@
     },
     "rebuildConfirm": {
       "title": "إعادة فحص كاملة",
-      "message": "مسح ذاكرة الفحص المؤقتة المحلية في Cockpit Tools وإعادة قراءة جميع ملفات جلسات Antigravity بوضع القراءة فقط. هل تريد المتابعة؟"
+      "message": "مسح ذاكرة الفحص المؤقتة المحلية في AIFast Link وإعادة قراءة جميع ملفات جلسات Antigravity بوضع القراءة فقط. هل تريد المتابعة؟"
     },
     "status": {
       "scanning": "جارٍ فحص قواعد بيانات جلسات Antigravity…",
@@ -9979,7 +9982,7 @@
       "statusOn": "قيد التشغيل",
       "statusOff": "متوقف",
       "connection": "يمكن للهاتف الاقتران والتواصل الفوري مع الكمبيوتر بعد إيقاف بيانات القياس عن بُعد.",
-      "launchScope": "تسري إعدادات القياس عن بُعد على النسخة الافتراضية المشغّلة من Cockpit Tools.",
+      "launchScope": "تسري إعدادات القياس عن بُعد على النسخة الافتراضية المشغّلة من AIFast Link.",
       "restartPending": "حُفظت الإعدادات. أعد تشغيل T3 Code لتطبيقها.",
       "environmentBlocked": "أوقفه متغير البيئة {{variable}}.",
       "policyBlocked": "أوقفته سياسة النظام.",
@@ -10160,7 +10163,7 @@
     },
     "planUnlinked": "غير مرتبط",
     "usagePending": "بانتظار المزامنة",
-    "syncUnavailable": "تعذّرت مزامنة حصة الأنفاق. شغّل T3 Code من Cockpit Tools وسجّل الدخول إلى هذا الحساب.",
+    "syncUnavailable": "تعذّرت مزامنة حصة الأنفاق. شغّل T3 Code من AIFast Link وسجّل الدخول إلى هذا الحساب.",
     "pendingSyncIdentity": "شغّل T3 Code للمزامنة",
     "overview": {
       "setDefaultAccount": "تعيين كافتراضي",

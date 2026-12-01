@@ -1041,8 +1041,8 @@ requires_openai_auth = true
 experimental_bearer_token = "sk-test"
 
 [model_providers.cockpit_api]
-name = "Cockpit Api"
-base_url = "https://chongcodex.cn/v1"
+name = "AIFast Link"
+base_url = "https://www.aifast.link/v1"
 wire_api = "responses"
 requires_openai_auth = false
 

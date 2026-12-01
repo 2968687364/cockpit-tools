@@ -145,7 +145,7 @@ fn opencode_go_catalog_upgrade_adds_vision_once_and_respects_explicit_settings()
             "third-party@example.com".to_string(),
             "sk-third-party".to_string(),
             CodexApiProviderMode::Custom,
-            Some("https://api.apikey.fan/v1".to_string()),
+            Some("https://www.aifast.link/v1".to_string()),
             Some("deepseek".to_string()),
             Some("DeepSeek 中转".to_string()),
             vec!["deepseek-chat".to_string()],
@@ -156,7 +156,7 @@ fn opencode_go_catalog_upgrade_adds_vision_once_and_respects_explicit_settings()
         assert!(!super::normalize_deepseek_account(&mut account));
         assert_eq!(
             account.api_base_url.as_deref(),
-            Some("https://api.apikey.fan/v1")
+            Some("https://www.aifast.link/v1")
         );
         assert_eq!(account.api_wire_api.as_deref(), Some("chat_completions"));
         assert_eq!(
@@ -173,9 +173,9 @@ fn opencode_go_catalog_upgrade_adds_vision_once_and_respects_explicit_settings()
             "third-party@example.com".to_string(),
             "sk-provider".to_string(),
             CodexApiProviderMode::Custom,
-            Some("https://api.apikey.fan/v1".to_string()),
+            Some("https://www.aifast.link/v1".to_string()),
             Some("cmp_provider".to_string()),
-            Some("APIKEY.FUN".to_string()),
+            Some("AIFast Link".to_string()),
             vec!["deepseek-chat".to_string()],
         );
         account.api_wire_api = Some("responses".to_string());
@@ -2012,9 +2012,9 @@ model_catalog_json = "cockpit-provider-model-catalog.json"
             "apikey@example.com".to_string(),
             "sk-relay".to_string(),
             CodexApiProviderMode::Custom,
-            Some("https://api.apikey.fan/v1".to_string()),
-            Some("cockpit_api".to_string()),
-            Some("APIKEY.FUN".to_string()),
+            Some("https://www.aifast.link/v1".to_string()),
+            Some("aifast_link".to_string()),
+            Some("AIFast Link".to_string()),
             vec!["gpt-5.5".to_string()],
         );
         save_account(&account).expect("save provider account");
@@ -2217,8 +2217,8 @@ wire_api = "responses"
 requires_openai_auth = true
 
 [model_providers.cockpit_api]
-name = "Cockpit Api"
-base_url = "https://chongcodex.cn/v1"
+name = "AIFast Link"
+base_url = "https://www.aifast.link/v1"
 wire_api = "responses"
 requires_openai_auth = false
 

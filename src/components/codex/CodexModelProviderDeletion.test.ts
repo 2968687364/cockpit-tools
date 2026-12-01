@@ -47,6 +47,7 @@ function harness() {
   const context: Record<string, any> = {
     useCallback: (fn: unknown) => fn,
     accounts, providers, findCodexAccountsForModelProviderDeletion,
+    findCodexModelProviderAccountIds: findCodexAccountsForModelProviderDeletion,
     providerDeletionRef: { current: false },
     selectedProviderIds: new Set(['provider']), batchTestResultSelectedProviderIds: new Set(['provider']),
     batchTestDeleting: false, batchTestSession: { running: false },

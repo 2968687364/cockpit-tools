@@ -652,10 +652,10 @@ function isClaudeApiKeyFunAccount(account: ClaudeAccount): boolean {
   const baseUrl = account.api_base_url?.trim().toLowerCase();
   return (
     providerId === CLAUDE_APIKEY_FUN_PROVIDER_ID ||
+    sourceTag === 'aifast_link' ||
     sourceTag === 'apikey_fun' ||
-    providerName === 'apikey.fan' ||
-    providerName === 'apikey.fun' ||
-    Boolean(baseUrl && /(^https?:\/\/)?([^/]+\.)?apikey\.(?:fan|fun)(\/|$)/i.test(baseUrl))
+    providerName === 'aifast link' ||
+    Boolean(baseUrl && /(^https?:\/\/)?([^/]+\.)?aifast\.link(\/|$)/i.test(baseUrl))
   );
 }
 
@@ -1380,7 +1380,7 @@ export function ClaudeAccountsPage({ subPlatform = 'desktop' }: ClaudeAccountsPa
         setApiBaseUrlInput(baseUrl);
         setApiProviderTemplateValues({});
         setApiKeyModelCatalogOverride(null);
-        setApiKeyNameInput(request.apiKeyName?.trim() || request.providerName?.trim() || 'APIKEY.FUN');
+        setApiKeyNameInput(request.apiKeyName?.trim() || request.providerName?.trim() || 'AIFast Link');
         setApiKeyInput(key);
         setApiKeyInputVisible(false);
         setDesktopGatewayAuthScheme('bearer');
@@ -1402,7 +1402,7 @@ export function ClaudeAccountsPage({ subPlatform = 'desktop' }: ClaudeAccountsPa
         setDesktopGatewayModelsError(null);
         setDesktopGatewayModelsMessage(t(
           'apiKeyFun.prefill.claudeDesktopReady',
-          '已带入 APIKEY.FUN 配置，请确认后添加到 Claude。',
+          '已带入 AIFast Link 配置，请确认后添加到 Claude。',
         ));
         desktopGatewayModelsFetchSignatureRef.current = normalizedBaseUrl
           ? `${key}\n${normalizedBaseUrl}\nbearer`
@@ -1420,7 +1420,7 @@ export function ClaudeAccountsPage({ subPlatform = 'desktop' }: ClaudeAccountsPa
         setApiBaseUrlInput(request.baseUrl?.trim() || CLAUDE_APIKEY_FUN_BASE_URL);
         setApiProviderTemplateValues({});
         setApiKeyModelCatalogOverride(request.modelCatalog ?? null);
-        setApiKeyNameInput(request.apiKeyName?.trim() || request.providerName?.trim() || 'APIKEY.FUN');
+        setApiKeyNameInput(request.apiKeyName?.trim() || request.providerName?.trim() || 'AIFast Link');
         setApiKeyInput(key);
         setApiKeyInputVisible(false);
         setAddModalError(null);

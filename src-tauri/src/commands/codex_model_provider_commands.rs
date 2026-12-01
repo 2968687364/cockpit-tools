@@ -74,11 +74,7 @@ fn codex_model_provider_usage_url(base_url: &str) -> Result<String, String> {
         _ => return Err("PROVIDER_BASE_URL_INVALID".to_string()),
     }
     let next_path = if url.path().is_empty() || url.path() == "/" {
-        if url.scheme() == "https" && matches!(url.host_str(), Some("api.apikey.fan" | "api.apikey.fun")) && url.port().is_none() && url.username().is_empty() && url.password().is_none() {
-            "/v1/usage".to_string()
-        } else {
-            "/usage".to_string()
-        }
+        "/usage".to_string()
     } else {
         format!("{}/usage", url.path().trim_end_matches('/'))
     };
@@ -2498,9 +2494,9 @@ mod new_api_usage_tests {
     }
 
     #[test]
-    fn apikey_fun_root_uses_versioned_usage_endpoint() {
-        assert_eq!(codex_model_provider_usage_url("https://api.apikey.fan").unwrap(), "https://api.apikey.fan/v1/usage");
-        assert_eq!(codex_model_provider_usage_url("https://api.apikey.fan/v1").unwrap(), "https://api.apikey.fan/v1/usage");
+    fn root_and_versioned_usage_endpoints_preserve_path() {
+        assert_eq!(codex_model_provider_usage_url("https://www.aifast.link").unwrap(), "https://www.aifast.link/usage");
+        assert_eq!(codex_model_provider_usage_url("https://www.aifast.link/v1").unwrap(), "https://www.aifast.link/v1/usage");
         assert_eq!(codex_model_provider_usage_url("https://other.example").unwrap(), "https://other.example/usage");
     }
 

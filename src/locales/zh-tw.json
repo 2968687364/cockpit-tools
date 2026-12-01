@@ -18,7 +18,7 @@
     "desktopPermissionTurbo": "全自動",
     "desktopQuotaCapsule": "配額膠囊",
     "restoreDesktopDefaults": "還原用戶端預設",
-    "desktopSettingsHint": "從 Cockpit Tools 啟動 Antigravity 桌面版時，會套用版面配置和本機預設權限。",
+    "desktopSettingsHint": "從 AIFast Link 啟動 Antigravity 桌面版時，會套用版面配置和本機預設權限。",
     "desktopLanguageChinese": "簡體中文",
     "initializeTitle": "Antigravity IDE 尚未初始化",
     "initializeThenSwitch": "先開啟 IDE，初始化後即可切換帳號。",
@@ -217,14 +217,14 @@
     "commonSettings": "常用設定",
     "automation": {
       "invalidPlatform": "未知的帳號平台。執行 cockpit-cli account platforms 可查看支援的平台 ID。",
-      "hostUnavailable": "請啟動使用此資料目錄的 Cockpit Tools 桌面版後再試一次。",
-      "responseTimeout": "Cockpit Tools 未在時限內傳回結果。再次變更前，請先確認目前狀態。",
+      "hostUnavailable": "請啟動使用此資料目錄的 AIFast Link 桌面版後再試一次。",
+      "responseTimeout": "AIFast Link 未在時限內傳回結果。再次變更前，請先確認目前狀態。",
       "versionMismatch": "CLI 與桌面版的帳號自動化協定版本不同，請一併更新。",
       "unauthorized": "無法驗證本機帳號自動化請求。",
       "invalidAccountId": "請輸入所選平台或 API 服務成員清單中的帳號 ID。",
       "accountNotFound": "在所選平台找不到該帳號。",
-      "operationFailed": "Cockpit Tools 無法完成操作，請查看應用程式記錄。",
-      "appPathMissing": "請在 Cockpit Tools 中設定用戶端路徑後再試著切換帳號。",
+      "operationFailed": "AIFast Link 無法完成操作，請查看應用程式記錄。",
+      "appPathMissing": "請在 AIFast Link 中設定用戶端路徑後再試著切換帳號。",
       "appPathMissingAfterSwitch": "帳號已切換，請先設定用戶端路徑再啟動。",
       "switchBusy": "此用戶端正在切換帳號，請等完成後再試。",
       "quotaUnsupported": "此帳號類型無法透過這個命令即時重新整理配額。移除 --refresh 即可查詢上次儲存的配額。",
@@ -256,7 +256,7 @@
     "apiBudget": {
       "sharedPool": "共用額度",
       "keyScope": "目前 Key",
-      "upgradeRequired": "請升級閘道所在電腦的 Cockpit Tools，以查看統計和請求記錄。",
+      "upgradeRequired": "請升級閘道所在電腦的 AIFast Link，以查看統計和請求記錄。",
       "gatewayName": "Cockpit 閘道",
       "accountingNote": "已記錄扣額不隨價格重算變動；估算價值可能不同。預算按 UTC 重置。",
       "preparing": "正在背景整理歷史統計，請稍後重試。",
@@ -333,7 +333,7 @@
       "waiting": "等待對話用量紀錄",
       "refreshFailed": "額度更新失敗，已保留上次結果。請重試。",
       "refreshPartial": "部分帳號額度更新失敗，已保留可用結果。",
-      "hostUnavailable": "Cockpit Tools 未連線，已暫停更新。",
+      "hostUnavailable": "AIFast Link 未連線，已暫停更新。",
       "refreshing": "更新中…",
       "recent": "最近紀錄",
       "recentAccount": "最近使用帳號",
@@ -782,7 +782,7 @@
       "desc": "此區域會固定顯示於所有頁面的右上角，適合投放活動資訊或品牌廣告。",
       "action": "查看詳情"
     },
-    "appName": "Cockpit Tools",
+    "appName": "AIFast Link",
     "collapse": "收合",
     "confirmDelete": "確認刪除",
     "confirmDeleteTag": "確認刪除標籤",
@@ -886,12 +886,12 @@
   },
   "sponsors": {
     "pageTitle": "贊助商",
-    "pageDesc": "感謝以下贊助商支持 Cockpit Tools。",
+    "pageDesc": "感謝以下贊助商支持 AIFast Link。",
     "loading": "正在載入贊助商...",
     "emptyTitle": "暫無贊助商",
     "emptyDesc": "目前遠端未開啟贊助商模組。",
     "listAriaLabel": "贊助商列表",
-    "defaultDescription": "感謝支持 Cockpit Tools。",
+    "defaultDescription": "感謝支持 AIFast Link。",
     "openSponsor": "查看"
   },
   "platformLayout": {
@@ -1141,12 +1141,12 @@
         "summary": "普通模型使用目前訂閱；帶前綴模型（如 cpa/gpt-5.6-sol）轉發到第三方 API。兩者皆依賴本機分流服務。",
         "rowSummary": "普通模型使用目前訂閱；帶前綴模型（如 cpa/gpt-5.6-sol）轉發到第三方 API。兩者皆依賴本機分流服務。",
         "confirmEnableTitle": "開啟第三方 API 路由？",
-        "confirmEnableMessage": "開啟後，Codex 的模型請求將透過 Cockpit Tools 本地服務分流。服務未運行時，官方訂閱與第三方模型皆可能無法使用。\n\n確認開啟嗎？",
+        "confirmEnableMessage": "開啟後，Codex 的模型請求將透過 AIFast Link 本地服務分流。服務未運行時，官方訂閱與第三方模型皆可能無法使用。\n\n確認開啟嗎？",
         "confirmEnableAction": "確認開啟",
         "confirmDisableTitle": "關閉第三方 API 路由？",
         "confirmDisableMessage": "關閉並生效後將停止本機閘道、恢復官方原生直連，所有第三方模型將不可用。\n\n確認關閉嗎？",
         "confirmDisableAction": "確認關閉",
-        "modalTip": "開啟後，官方訂閱與第三方模型都會經過本地分流服務。請保持 Cockpit Tools 背景執行；服務異常時會自動復原，連續失敗則退回官方配置。",
+        "modalTip": "開啟後，官方訂閱與第三方模型都會經過本地分流服務。請保持 AIFast Link 背景執行；服務異常時會自動復原，連續失敗則退回官方配置。",
         "modelRequired": "每個已啟用的 API 路由至少需要選擇一個模型。",
         "runningSaveTitle": "路由配置何時生效？",
         "runningSaveMessage": "此 Codex 執行個體正在執行。立即取代本地服務會中斷目前對話。\n\n選擇「儲存並重啟 Codex」立即生效；選擇「僅儲存，稍後生效」不會影響目前工作階段。",
@@ -1316,7 +1316,7 @@
       "platform": "平台"
     },
     "title": "應用程式設定",
-    "subtitle": "個性化您的 Cockpit Tools 體驗。",
+    "subtitle": "個性化您的 AIFast Link 體驗。",
     "tabs": {
       "general": "通用",
       "network": "網路服務",
@@ -1388,7 +1388,7 @@
       "floatingCardShowNowAction": "顯示懸浮卡片",
       "dataDir": "資料目錄",
       "dataDirDesc": "帳號與設定檔的儲存位置。",
-      "dataDirPending": "重新啟動後，Cockpit Tools 將讀取 {{path}} 中的資料。",
+      "dataDirPending": "重新啟動後，AIFast Link 將讀取 {{path}} 中的資料。",
       "dataDirPendingDefault": "重新啟動後將使用預設目錄。",
       "dataDirEnvironment": "目前啟動使用 COCKPIT_TOOLS_DATA_DIR 指定的目錄。",
       "topRightAdVisible": "顯示頂部推廣",
@@ -1410,7 +1410,7 @@
       "codexSyncWsl": "同步 Codex 到 WSL",
       "codexSyncWslDesc": "切換預設 Codex 帳號後，也會把 auth.json 和 config.toml 寫入 WSL 的 Codex 設定目錄。",
       "codexAppUiInjection": "顯示 API 服務額度",
-      "codexAppUiInjectionDesc": "綁定 API 服務的 Codex 底列顯示所選模型的額度（GPT 5 小時／週配額、DeepSeek 餘額或 Grok 額度），以及目前對話的輸出速度、快取命中率。點擊可查看額度、對話指標和 API 服務統計，切換目前對話／全部服務的請求記錄，查看更多或重新整理。無法確認對話關聯或有效計時不足時，對應指標顯示 —。需保持 Cockpit Tools 在背景執行；額度更新需要網路。",
+      "codexAppUiInjectionDesc": "綁定 API 服務的 Codex 底列顯示所選模型的額度（GPT 5 小時／週配額、DeepSeek 餘額或 Grok 額度），以及目前對話的輸出速度、快取命中率。點擊可查看額度、對話指標和 API 服務統計，切換目前對話／全部服務的請求記錄，查看更多或重新整理。無法確認對話關聯或有效計時不足時，對應指標顯示 —。需保持 AIFast Link 在背景執行；額度更新需要網路。",
       "codexAppUiInjectionPoolLabel": "帳號",
       "codexAppUiInjectionWeeklyLabel": "週",
       "codexAppUiInjectionFiveHourLabel": "5 小時",
@@ -1531,7 +1531,7 @@
       "sideNavLayoutClassic": "經典佈局",
       "antigravityDualSwitchNoRestart": "無感雙通道切號（不重啟）",
       "antigravityDualSwitchNoRestartDesc": "切號時同時執行本地落盤與擴充套件無感切號，不再自動重啟 Antigravity IDE。",
-      "appAutoLaunch": "開機時啟動 Cockpit Tools",
+      "appAutoLaunch": "開機時啟動 AIFast Link",
       "appAutoLaunchDesc": "系統登入後自動啟動應用。若 Windows 開機時出現 PowerShell 錯誤，請先關閉此選項。",
       "startupWakeupDisabled": "關閉",
       "startupWakeupImmediate": "立即喚醒",
@@ -1677,7 +1677,7 @@
         "quotaCompatDesc": "API 服務和透過 Cockpit 切換的 OAuth 綁定 API Key 執行個體可隨時送出文字。上游實際額度與生圖限制仍然有效。此開關適用於手動設定的 OAuth 與外部 API 混合模式。",
         "configFailed": "設定讀取或儲存失敗：{{error}}",
         "nativePredictions": "原生下一步預測（Tab）",
-        "nativePredictionsDesc": "預設開啟。使用目前對話的 API 供應商和模型產生下一則訊息建議，會增加 API 用量。變更後請重新啟動相關 Codex 執行個體，並讓 Cockpit Tools 保持執行。"
+        "nativePredictionsDesc": "預設開啟。使用目前對話的 API 供應商和模型產生下一則訊息建議，會增加 API 用量。變更後請重新啟動相關 Codex 執行個體，並讓 AIFast Link 保持執行。"
       },
       "timeDisplayMode": "時間顯示",
       "timeDisplayModeDesc": "選擇帳號卡片與列表的時間內容，預設為切換時間",
@@ -1702,7 +1702,7 @@
       "qoderCnAutoRefresh": "Qoder CN 自動刷新配額"
     },
     "network": {
-      "apiTitle": "反重力駕駛艙 API",
+      "apiTitle": "AIFast Link API",
       "wsService": "WebSocket 服務",
       "wsServiceDesc": "允許外部程式 (如 VS Code 擴充功能) 連接控制",
       "preferredPort": "偏好連接埠",
@@ -1742,7 +1742,7 @@
       "proxyUrlRequired": "啟用全域代理時，代理位址不可為空。"
     },
     "about": {
-      "appName": "Cockpit Tools",
+      "appName": "AIFast Link",
       "slogan": "專業帳號管理解決方案",
       "author": "主作者",
       "wechat": "微信公眾號",
@@ -1770,7 +1770,10 @@
       "releaseHistorySectionChanged": "變更",
       "releaseHistorySectionFixed": "修復",
       "releaseHistorySectionRemoved": "移除",
-      "downloadThisVersion": "下載此版本"
+      "downloadThisVersion": "下載此版本",
+      "website": "官方網站",
+      "shop": "發卡站",
+      "shopDesc": "儲值卡 / 成品號"
     },
     "saveSettings": "儲存設定",
     "transfer": {
@@ -2786,7 +2789,7 @@
     "stopApiServiceFailedContinue": "API 服務未正常關閉，將繼續重新啟動...",
     "skipThisVersion": "跳過此版本",
     "skipFailed": "跳過此更新失敗：{{error}}",
-    "installFailedTranslocated": "應用程式正在唯讀位置執行（macOS App Translocation），無法安裝更新。請結束 Cockpit Tools，在 Finder 中將其移至「應用程式」檔案夾，重新開啟後再重試更新。"
+    "installFailedTranslocated": "應用程式正在唯讀位置執行（macOS App Translocation），無法安裝更新。請結束 AIFast Link，在 Finder 中將其移至「應用程式」檔案夾，重新開啟後再重試更新。"
   },
   "closeDialog": {
     "minimizeWindow": "最小化",
@@ -3292,11 +3295,11 @@
     },
     "exportFormat": {
       "label": "匯出格式",
-      "cockpitTools": "Cockpit Tools",
+      "cockpitTools": "AIFast Link",
       "authJson": "官方 auth.json",
       "sub2api": "sub2api 格式",
       "cpa": "cpa 格式",
-      "agentIdentityCpaUnsupported": "Agent Identity 帳號不支援 cpa 格式，請使用 Cockpit Tools 或 sub2api 格式匯出。",
+      "agentIdentityCpaUnsupported": "Agent Identity 帳號不支援 cpa 格式，請使用 AIFast Link 或 sub2api 格式匯出。",
       "agentIdentityPrivateKeyNotice": "匯出內容包含 Agent Identity 私密金鑰，可用於在其他裝置還原帳號。請像密碼一樣妥善保管。",
       "buildFailed": "無法產生匯出內容：所選帳號包含不支援的類型或驗證資訊不完整。",
       "downloadAll": "一鍵下載全部",
@@ -3380,8 +3383,8 @@
       "testAuthFailed": "服務可達，但驗證失敗：{{detail}}。請檢查 API 服務密鑰或帳號登入狀態。",
       "testServiceUnavailable": "服務可達，但目前不可用：{{detail}}。請檢查服務是否啟用、帳號集合是否為空或帳號是否可用。",
       "gatewayErrors": {
-        "authUnavailable": "帳號池目前沒有可調度帳號；帳號可能正在冷卻、授權失效或額度受限，請在 Cockpit Tools 的 API 服務頁查看帳號狀態。",
-        "authNotFound": "帳號池目前沒有已設定的可用帳號，請在 Cockpit Tools 的 API 服務頁新增或啟用帳號。",
+        "authUnavailable": "帳號池目前沒有可調度帳號；帳號可能正在冷卻、授權失效或額度受限，請在 AIFast Link 的 API 服務頁查看帳號狀態。",
+        "authNotFound": "帳號池目前沒有已設定的可用帳號，請在 AIFast Link 的 API 服務頁新增或啟用帳號。",
         "accountConcurrencyExceeded": "帳號並行請求已達上限，請稍後重試。",
         "providerRetryAfter": "供應商要求暫停請求，請在 {{seconds}} 秒後重試。",
         "audioInvalidRequest": "音訊請求無效：{{detail}}",
@@ -3842,7 +3845,7 @@
           "name": "SiliconFlow"
         },
         "cockpit_api": {
-          "name": "Cockpit Api"
+          "name": "AIFast Link"
         }
       },
       "oauthBinding": {
@@ -5164,7 +5167,7 @@
       "saveFailed": "儲存帳號備註失敗：{{error}}"
     },
     "cockpitApi": {
-      "panelTitle": "Cockpit Api 服務面板",
+      "panelTitle": "AIFast Link 服務面板",
       "servicePanel": "服務面板",
       "balance": "額度",
       "requests": "請求",
@@ -8726,7 +8729,7 @@
       "backToCurrent": "返回",
       "switchToThisAccount": "切換",
       "openDetails": "打開詳情頁",
-      "openCockpitTools": "打開 Cockpit Tools"
+      "openCockpitTools": "打開 AIFast Link"
     },
     "empty": {
       "title": "暫無帳號",
@@ -8895,7 +8898,7 @@
   },
   "relay": {
     "pageTitle": "專屬中轉站",
-    "pageDesc": "為 Cockpit Tools 使用者提供的合作 API 服務，可用於 Codex API Key 帳號。",
+    "pageDesc": "為 AIFast Link 使用者提供的合作 API 服務，可用於 Codex API Key 帳號。",
     "loading": "正在載入中轉站...",
     "emptyTitle": "中轉站未開啟",
     "emptyDesc": "目前遠端設定未開啟專屬中轉站。",
@@ -8924,16 +8927,16 @@
   },
   "apiKeyFun": {
     "eyebrow": "中轉站",
-    "title": "APIKEY.FUN 中轉站",
-    "description": "Cockpit 官方合作中轉站，為使用者提供穩定、開放、高性價比的大模型 API 接入服務。支援 Claude、ChatGPT、Grok、Gemini、智譜 GLM、Kimi、DeepSeek 等主流模型，適合在 Codex、Gemini CLI、Claude Code 及其他開發工具中統一設定使用。透過 Cockpit 專屬連結註冊，可享最高儲值永久 95 折優惠。",
+    "title": "AIFast Link",
+    "description": "AIFast Link 專注 GPT 與 Claude 系列模型 API 接入，服務程式開發、內容創作、智慧問答與自動化工作流。支援 OpenAI 相容協定，可在 Codex、Claude Code、Gemini CLI、Cherry Studio、Chatbox、Dify 等工具中統一設定使用。",
     "register": "專屬註冊連結",
     "docs": "官方文件",
     "viewNow": "立即查看",
     "queryTitle": "金鑰額度查詢",
-    "queryDesc": "輸入 APIKEY.FUN 的 API Key 後會自動查詢額度。",
+    "queryDesc": "輸入 AIFast Link 的 API Key 後會自動查詢額度。",
     "keyNotSet": "尚未輸入金鑰",
     "apiKeyLabel": "API 金鑰",
-    "apiKeyPlaceholder": "貼上在 APIKEY.FUN 控制台建立的 API Key",
+    "apiKeyPlaceholder": "貼上在 AIFast Link 控制台建立的 API Key",
     "hideKey": "隱藏",
     "showKey": "顯示",
     "endpointLabel": "接入端點",
@@ -8944,7 +8947,7 @@
     "saving": "寫入中",
     "saveSuccess": "已寫入 Codex Provider：{{name}}",
     "toolsTitle": "一鍵寫入客戶端",
-    "toolsDesc": "依照 APIKEY.FUN 文件與 CC Switch 的落盤方式，直接寫入本機客戶端設定檔。",
+    "toolsDesc": "依照 AIFast Link 文件與 CC Switch 的落盤方式，直接寫入本機客戶端設定檔。",
     "endpoint": {
       "global": "全球線路",
       "globalDesc": "官方預設 API Base，適合多數網路環境。",
@@ -9058,8 +9061,8 @@
       "addToGeminiCliFailed": "加入 Gemini CLI 失敗：{{error}}"
     },
     "prefill": {
-      "codexReady": "已填入 APIKEY.FUN 設定，請確認後新增至 Codex。",
-      "claudeDesktopReady": "已帶入 APIKEY.FUN 設定，請確認後加入 Claude。"
+      "codexReady": "已填入 AIFast Link 設定，請確認後新增至 Codex。",
+      "claudeDesktopReady": "已帶入 AIFast Link 設定，請確認後加入 Claude。"
     },
     "copyKey": "複製金鑰",
     "clearKey": "清除輸入",
@@ -9077,7 +9080,7 @@
       "title": "使用 API 密鑰",
       "family": "分組",
       "platform": "目前系統",
-      "unsupportedGroup": "Cockpit Tools 目前沒有適用於 APIKEY.FUN {{family}} 介面的用戶端設定範本。可以在支援此介面的用戶端手動設定。"
+      "unsupportedGroup": "AIFast Link 目前沒有適用於 AIFast Link {{family}} 介面的用戶端設定範本。可以在支援此介面的用戶端手動設定。"
     },
     "campaign": {
       "badge": "雙11",
@@ -9267,7 +9270,7 @@
     "apiKey": {
       "desc": "將 Claude CLI API Key 儲存為獨立憑證；切換或啟動 CLI 時會寫入 Claude Code settings.json 的 env，不會寫入 Claude 登入狀態。",
       "nameLabel": "帳號名稱",
-      "namePlaceholder": "選填，例如 APIKEY.FUN",
+      "namePlaceholder": "選填，例如 AIFast Link",
       "keyLabel": "API 金鑰",
       "placeholder": "貼上供應商 API Key",
       "hide": "隱藏 API Key",
@@ -9478,8 +9481,8 @@
     "desc": "管理 OpenCode Go / Zen 檔 API Key，並按檔位篩選列表。金鑰保存在本機應用資料目錄。"
   },
   "chatgptPlan": {
-    "callbackReceived": "已收到授權回呼，請返回 Cockpit Tools 查看結果。",
-    "callbackFailed": "回呼無效或授權尚未完成，請返回 Cockpit Tools 重試。",
+    "callbackReceived": "已收到授權回呼，請返回 AIFast Link 查看結果。",
+    "callbackFailed": "回呼無效或授權尚未完成，請返回 AIFast Link 重試。",
     "title": "ChatGPT 方案",
     "description": "獨立授權 ChatGPT 方案，供 API 服務呼叫模型。",
     "localStatsHint": "請求數及 Token 用量僅統計本 API 服務的呼叫；方案餘額請至 ChatGPT 查看。",
@@ -9488,7 +9491,7 @@
     "manage": "管理",
     "manageTitle": "管理方案授權",
     "connectTitle": "OpenAI 官方授權",
-    "consent": "允許 Cockpit Tools 使用你的 ChatGPT 方案完成模型請求。用量及限制可在 ChatGPT 設定中管理。",
+    "consent": "允許 AIFast Link 使用你的 ChatGPT 方案完成模型請求。用量及限制可在 ChatGPT 設定中管理。",
     "credentialsHint": "方案憑證獨立儲存在本機，由 API 服務自動更新。原有 Codex 授權及切換帳號流程維持不變。",
     "waiting": "等待瀏覽器完成授權…",
     "reopen": "重新開啟",
@@ -9870,7 +9873,7 @@
     },
     "rebuildConfirm": {
       "title": "重新掃描",
-      "message": "將清空 Cockpit Tools 的本機掃描快取，並以唯讀方式重新讀取全部 Antigravity 工作階段資料。確認繼續？"
+      "message": "將清空 AIFast Link 的本機掃描快取，並以唯讀方式重新讀取全部 Antigravity 工作階段資料。確認繼續？"
     },
     "status": {
       "scanning": "正在掃描 Antigravity 工作階段資料庫…",
@@ -9979,7 +9982,7 @@
       "statusOn": "已開啟",
       "statusOff": "已關閉",
       "connection": "關閉遙測後，手機仍可配對並與電腦即時通訊。",
-      "launchScope": "遙測設定適用於由 Cockpit Tools 啟動的 T3 Code 預設執行個體。",
+      "launchScope": "遙測設定適用於由 AIFast Link 啟動的 T3 Code 預設執行個體。",
       "restartPending": "設定已儲存。重新啟動 T3 Code 後，遙測設定生效。",
       "environmentBlocked": "已由環境變數 {{variable}} 關閉。",
       "policyBlocked": "已由系統原則關閉。",
@@ -10160,7 +10163,7 @@
     },
     "planUnlinked": "未連結",
     "usagePending": "待同步",
-    "syncUnavailable": "無法同步通道配額。請從 Cockpit Tools 啟動 T3 Code 並登入此帳號。",
+    "syncUnavailable": "無法同步通道配額。請從 AIFast Link 啟動 T3 Code 並登入此帳號。",
     "pendingSyncIdentity": "待啟動同步身分",
     "overview": {
       "setDefaultAccount": "設為預設",

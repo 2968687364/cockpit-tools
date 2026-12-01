@@ -11,24 +11,24 @@ import {
   normalizeApiKeyFunProviderBaseUrl,
 } from "./apikeyFunLinks.ts";
 
-test("apikey.fan constants use the new domain", () => {
-  assert.equal(APIKEY_FUN_REGISTER_URL, "https://apikey.fan/register?aff=cockpit");
-  assert.equal(APIKEY_FUN_GLOBAL_ENDPOINT, "https://api.apikey.fan");
-  assert.equal(APIKEY_FUN_DIRECT_ENDPOINT, "https://slb.apikey.fan");
-  assert.equal(APIKEY_FUN_PROVIDER_BASE_URL, "https://api.apikey.fan/v1");
+test("AIFast Link constants point to www.aifast.link", () => {
+  assert.equal(APIKEY_FUN_REGISTER_URL, "https://www.aifast.link/sign-up?aff=Yn4q");
+  assert.equal(APIKEY_FUN_GLOBAL_ENDPOINT, "https://www.aifast.link");
+  assert.equal(APIKEY_FUN_DIRECT_ENDPOINT, "https://www.aifast.link");
+  assert.equal(APIKEY_FUN_PROVIDER_BASE_URL, "https://www.aifast.link/v1");
 });
 
-test("official URLs migrate from the legacy domain to apikey.fan", () => {
+test("official URLs normalize aifast.link hosts to the affiliate signup link", () => {
   assert.equal(
-    normalizeApiKeyFunOfficialUrl("https://apikey.fun/"),
+    normalizeApiKeyFunOfficialUrl("https://aifast.link/"),
     APIKEY_FUN_REGISTER_URL,
   );
   assert.equal(
-    normalizeApiKeyFunOfficialUrl("https://apikey.fun/register?aff=other"),
+    normalizeApiKeyFunOfficialUrl("https://aifast.link/register?aff=other"),
     APIKEY_FUN_REGISTER_URL,
   );
   assert.equal(
-    normalizeApiKeyFunOfficialUrl("https://apikey.fan/register"),
+    normalizeApiKeyFunOfficialUrl("https://www.aifast.link/sign-up"),
     APIKEY_FUN_REGISTER_URL,
   );
   assert.equal(
@@ -37,20 +37,20 @@ test("official URLs migrate from the legacy domain to apikey.fan", () => {
   );
 });
 
-test("provider base URL detection accepts current and legacy APIKEY hosts", () => {
-  assert.equal(isApiKeyFunProviderBaseUrl("https://api.apikey.fan/v1"), true);
-  assert.equal(isApiKeyFunProviderBaseUrl("https://api.apikey.fun/v1/"), true);
-  assert.equal(isApiKeyFunProviderBaseUrl("https://api.apikey.fan/v2"), false);
+test("provider base URL detection accepts www.aifast.link and apex aifast.link", () => {
+  assert.equal(isApiKeyFunProviderBaseUrl("https://www.aifast.link/v1"), true);
+  assert.equal(isApiKeyFunProviderBaseUrl("https://aifast.link/v1/"), true);
+  assert.equal(isApiKeyFunProviderBaseUrl("https://www.aifast.link/v2"), false);
 });
 
-test("provider base URL normalization rewrites only the legacy APIKEY.FUN host", () => {
+test("provider base URL normalization canonicalizes apex aifast.link to www.aifast.link", () => {
   assert.equal(
-    normalizeApiKeyFunProviderBaseUrl("https://api.apikey.fun/v1/"),
-    "https://api.apikey.fan/v1",
+    normalizeApiKeyFunProviderBaseUrl("https://aifast.link/v1/"),
+    "https://www.aifast.link/v1",
   );
   assert.equal(
-    normalizeApiKeyFunProviderBaseUrl("https://api.apikey.fan/v1"),
-    "https://api.apikey.fan/v1",
+    normalizeApiKeyFunProviderBaseUrl("https://www.aifast.link/v1"),
+    "https://www.aifast.link/v1",
   );
   assert.equal(
     normalizeApiKeyFunProviderBaseUrl("https://relay.example.com/v1"),

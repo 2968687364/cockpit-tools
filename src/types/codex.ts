@@ -328,7 +328,7 @@ export interface CodexResetCreditsSnapshot {
   next_expires_at?: number;
 }
 
-const COCKPIT_API_BASE_URL = "https://chongcodex.cn/v1";
+const COCKPIT_API_BASE_URL = "https://www.aifast.link/v1";
 
 function normalizeCodexApiBaseUrlForMatch(rawValue?: string | null): string {
   const trimmed = (rawValue || "").trim();
@@ -1157,7 +1157,8 @@ export function isCodexNewApiAccount(account: CodexAccount): boolean {
   const planType = (account.plan_type || "").trim().toUpperCase();
   return (
     isCodexApiKeyAccount(account) &&
-    (providerId === "cockpit_api" ||
+    (providerId === "aifast_link" ||
+      providerId === "cockpit_api" ||
       providerId === "new_api" ||
       isCodexCockpitApiBaseUrl(account.api_base_url) ||
       planType === "COCKPIT API" ||

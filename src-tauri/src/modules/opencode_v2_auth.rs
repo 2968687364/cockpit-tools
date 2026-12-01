@@ -226,7 +226,7 @@ fn import_entry(account_id: &str, legacy: Value) -> Result<(String, Vec<u8>), St
     let input = serde_json::to_vec(&json!([{
         "id":id,
         "integrationID":"openai",
-        "label":"Cockpit Tools",
+        "label":"AIFast Link",
         "active":false,
         "value":value,
     }]))

@@ -1,9 +1,9 @@
-export const APIKEY_FUN_REGISTER_URL = 'https://apikey.fan/register?aff=cockpit';
-export const APIKEY_FUN_DOCS_URL = 'https://apikey.fan/docs';
-export const APIKEY_FUN_GLOBAL_ENDPOINT = 'https://api.apikey.fan';
-export const APIKEY_FUN_DIRECT_ENDPOINT = 'https://slb.apikey.fan';
-export const APIKEY_FUN_SOURCE_TAG = 'apikey_fun';
-const APIKEY_FUN_LEGACY_PROVIDER_BASE_URL = 'https://api.apikey.fun/v1';
+export const APIKEY_FUN_REGISTER_URL = 'https://www.aifast.link/sign-up?aff=Yn4q';
+export const APIKEY_FUN_DOCS_URL = 'https://www.aifast.link';
+export const APIKEY_FUN_GLOBAL_ENDPOINT = 'https://www.aifast.link';
+export const APIKEY_FUN_DIRECT_ENDPOINT = 'https://www.aifast.link';
+export const APIKEY_FUN_SOURCE_TAG = 'aifast_link';
+const APIKEY_FUN_LEGACY_PROVIDER_BASE_URL = 'https://aifast.link/v1';
 export const APIKEY_FUN_DEFAULT_MODEL_CATALOG = [
   'gpt-6.1-sol',
   'gpt-5.6-sol',
@@ -30,8 +30,8 @@ export function normalizeApiKeyFunOfficialUrl(value?: string | null): string {
     const hostname = parsed.hostname.toLowerCase();
     if (
       parsed.protocol === 'https:' &&
-      (hostname === 'apikey.fan' || hostname === 'apikey.fun') &&
-      (parsed.pathname === '/' || parsed.pathname === '/register')
+      (hostname === 'www.aifast.link' || hostname === 'aifast.link') &&
+      (parsed.pathname === '/' || parsed.pathname === '/sign-up' || parsed.pathname === '/register')
     ) {
       return APIKEY_FUN_REGISTER_URL;
     }
@@ -66,8 +66,8 @@ export function normalizeApiKeyFunProviderBaseUrl(value?: string | null): string
   if (!raw) return raw;
   try {
     const parsed = new URL(raw);
-    if (parsed.hostname.toLowerCase() === 'api.apikey.fun') {
-      parsed.hostname = 'api.apikey.fan';
+    if (parsed.hostname.toLowerCase() === 'aifast.link') {
+      parsed.hostname = 'www.aifast.link';
     }
     return `${parsed.protocol}//${parsed.host}${parsed.pathname.replace(/\/+$/, '')}`;
   } catch {

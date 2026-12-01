@@ -1,6 +1,6 @@
-//! APIKEY.FUN 一键 Gemini CLI 落盘。
+//! AIFast Link 一键 Gemini CLI 落盘。
 //!
-//! 按官方文档 https://apikey.fan/docs/gemini 把三个变量写入 `~/.gemini/.env`：
+//! 把三个变量写入 `~/.gemini/.env`：
 //!   GOOGLE_GEMINI_BASE_URL / GEMINI_API_KEY / GEMINI_MODEL
 //! 并把 `~/.gemini/settings.json` 的认证方式切到 `gemini-api-key`
 //! （`security.auth.selectedType`），否则 `GOOGLE_GEMINI_BASE_URL` 只在
@@ -20,8 +20,8 @@ use serde_json::{json, Value};
 
 use super::atomic_write::replace_private_string_if_matches;
 
-/// 官方记录的 Gemini CLI 根地址（不带 /v1）。
-pub const GOOGLE_GEMINI_BASE_URL: &str = "https://api.apikey.fan";
+/// AIFast Link Gemini CLI 根地址（不带 /v1）。
+pub const GOOGLE_GEMINI_BASE_URL: &str = "https://www.aifast.link";
 
 const GEMINI_API_KEY_AUTH: &str = "gemini-api-key";
 const MAX_ENV_BYTES: u64 = 64 * 1024;
@@ -184,7 +184,7 @@ mod tests {
         assert!(merged.contains("# comment\n"));
         assert!(merged.contains("GOOGLE_CLOUD_PROJECT=\"p\"\n"));
         assert!(!merged.contains("old"));
-        assert!(merged.contains("GOOGLE_GEMINI_BASE_URL=\"https://api.apikey.fan\"\n"));
+        assert!(merged.contains("GOOGLE_GEMINI_BASE_URL=\"https://www.aifast.link\"\n"));
         assert!(merged.contains("GEMINI_API_KEY=\"sk-new\"\n"));
         assert!(merged.contains("GEMINI_MODEL=\"gemini-3-pro-preview\"\n"));
     }

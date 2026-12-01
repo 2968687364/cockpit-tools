@@ -171,6 +171,8 @@ function isAllowedEnglishReuse(key, value) {
     'OAuth',
     'Token / JSON',
     // 品牌名 / 产品名允许跨语言保持英文原文
+    'AIFast Link',
+    'AIFast Link API',
     'Cockpit Tools',
     'Cockpit Api',
     'Antigravity',

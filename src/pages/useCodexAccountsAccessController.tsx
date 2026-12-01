@@ -2292,10 +2292,8 @@ export function useCodexAccountsAccessController(context: CodexAccountsAccessCon
             .toLowerCase();
           return (
             normalizedTemplateBaseUrl === normalizedRequestBaseUrl ||
-            searchable.includes("apikey.fan") ||
-            searchable.includes("apikey.fun") ||
-            searchable.includes("api.apikey.fan") ||
-            searchable.includes("api.apikey.fun")
+            searchable.includes("aifast.link") ||
+            searchable.includes("aifast link")
           );
         }) ?? null;
 
@@ -2309,7 +2307,7 @@ export function useCodexAccountsAccessController(context: CodexAccountsAccessCon
       setManagedProviderApiKeyId("");
       setApiProviderPresetId(sponsorTemplate?.id ?? CODEX_API_PROVIDER_CUSTOM_ID);
       setNewManagedProviderNameInput(
-        sponsorTemplate?.name ?? request.providerName?.trim() ?? "APIKEY.FUN",
+        sponsorTemplate?.name ?? request.providerName?.trim() ?? "AIFast Link",
       );
       setApiModelCatalogInput((request.modelCatalog ?? []).join("\n"));
       setApiModelContextWindowsInput({});

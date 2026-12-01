@@ -855,6 +855,7 @@ fn write_api_provider_to_config_toml(
 fn collect_managed_api_key_provider_ids() -> HashSet<String> {
     HashSet::from([
         CODEX_RUNTIME_MODEL_PROVIDER_ID.to_string(),
+        "aifast_link".to_string(),
         CODEX_COCKPIT_API_PROVIDER_ID.to_string(),
         CODEX_LEGACY_API_KEY_OPENAI_PROVIDER_ID.to_string(),
     ])

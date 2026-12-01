@@ -327,8 +327,8 @@ requires_openai_auth = true
 experimental_bearer_token = "sk-history"
 
 [model_providers.cockpit_api]
-name = "Cockpit Api"
-base_url = "https://chongcodex.cn/v1"
+name = "AIFast Link"
+base_url = "https://www.aifast.link/v1"
 wire_api = "responses"
 requires_openai_auth = false
 
@@ -1007,9 +1007,9 @@ X-Custom = "keep-me"
             "relay@example.com".to_string(),
             "sk-test".to_string(),
             CodexApiProviderMode::Custom,
-            Some("https://api.apikey.fun/v1".to_string()),
+            Some("https://aifast.link/v1".to_string()),
             Some("apikey_fun".to_string()),
-            Some("APIKEY.FUN".to_string()),
+            Some("AIFast Link".to_string()),
             vec!["gpt-5.5".to_string()],
         );
         account.api_wire_api = Some("chat_completions".to_string());
@@ -1017,7 +1017,7 @@ X-Custom = "keep-me"
         assert!(migrate_apikey_fun_account(&mut account));
         assert_eq!(
             account.api_base_url.as_deref(),
-            Some("https://api.apikey.fan/v1")
+            Some("https://www.aifast.link/v1")
         );
         assert_eq!(account.api_wire_api.as_deref(), Some("responses"));
     }
@@ -1029,9 +1029,9 @@ X-Custom = "keep-me"
             "relay@example.com".to_string(),
             "sk-test".to_string(),
             CodexApiProviderMode::Custom,
-            Some("https://api.apikey.fan/v1".to_string()),
+            Some("https://www.aifast.link/v1".to_string()),
             Some("apikey_fun".to_string()),
-            Some("APIKEY.FUN".to_string()),
+            Some("AIFast Link".to_string()),
             vec!["gpt-5.5".to_string()],
         );
         account.api_wire_api = Some("responses".to_string());
@@ -1039,7 +1039,7 @@ X-Custom = "keep-me"
         assert!(!migrate_apikey_fun_account(&mut account));
         assert_eq!(
             account.api_base_url.as_deref(),
-            Some("https://api.apikey.fan/v1")
+            Some("https://www.aifast.link/v1")
         );
     }
 
@@ -1047,10 +1047,10 @@ X-Custom = "keep-me"
     fn remote_api_key_imagegen_does_not_disable_hosted_chat_tool() {
         let base_dir = make_temp_dir("codex-remote-api-key-imagegen-test");
         let provider_config = resolve_api_provider_config(
-            Some("https://api.apikey.fun/v1"),
+            Some("https://www.aifast.link/v1"),
             Some(CodexApiProviderMode::Custom),
             Some("apikey_fun"),
-            Some("APIKey.fun"),
+            Some("AIFast Link"),
         )
         .expect("resolve provider config");
 

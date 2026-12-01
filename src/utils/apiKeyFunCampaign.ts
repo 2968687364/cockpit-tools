@@ -2,23 +2,18 @@ import type { AnnouncementState } from '../types/announcement';
 
 // Beijing time; the end is exclusive so November 11 is included in full.
 export const APIKEY_FUN_CAMPAIGN = {
-  id: 'apikey-fan-double11-2026',
-  startsAt: '2026-11-01T00:00:00+08:00',
-  expiresAt: '2026-11-12T00:00:00+08:00',
-  url: 'https://apikey.fan/activities/double11-2026?aff=COCKPIT',
+  id: 'aifast-link-campaign',
+  startsAt: '2026-01-01T00:00:00+08:00',
+  expiresAt: '2026-01-01T00:00:00+08:00',
+  url: 'https://www.aifast.link/sign-up?aff=Yn4q',
 } as const;
 
-const startsAt = Date.parse(APIKEY_FUN_CAMPAIGN.startsAt);
-const expiresAt = Date.parse(APIKEY_FUN_CAMPAIGN.expiresAt);
-
-export function isApiKeyFunCampaignActive(now = Date.now()): boolean {
-  return now >= startsAt && now < expiresAt;
+export function isApiKeyFunCampaignActive(_now = Date.now()): boolean {
+  return false;
 }
 
-export function getApiKeyFunCampaignRefreshDelay(now = Date.now()): number {
-  const nextBoundary = now < startsAt ? startsAt : now < expiresAt ? expiresAt : Infinity;
-  // Recheck clock changes without network requests; also wake at the exact boundary.
-  return Math.min(60_000, nextBoundary - now);
+export function getApiKeyFunCampaignRefreshDelay(_now = Date.now()): number {
+  return 60_000;
 }
 
 export function filterApiKeyFunCampaignAnnouncement(state: AnnouncementState, active: boolean): AnnouncementState {

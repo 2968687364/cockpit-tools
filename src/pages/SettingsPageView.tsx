@@ -7,7 +7,7 @@ import { AntigravityMenuBarQuotaSelect } from '../components/AntigravityMenuBarQ
 import { CodexProxyDirectHosts } from '../components/codex/CodexProxyDirectHosts';
 import { SingleSelectDropdown } from '../components/SingleSelectDropdown';
 import './settings/Settings.css';
-import { Github, User, Rocket, Save, AlertCircle, RefreshCw, Heart, MessageSquare, FileText, Download, X } from 'lucide-react';
+import { Github, Globe, ShoppingBag, Rocket, Save, AlertCircle, RefreshCw, MessageSquare, FileText, Download, X } from 'lucide-react';
 import type { MenuBarQuotaPlatform, useSettingsPageController } from "./SettingsPage";
 import { SettingsGeneralPanel } from "./SettingsGeneralPanel";
 
@@ -131,7 +131,7 @@ export function SettingsPageView(props: SettingsPageViewProps) {
         {/* === Network Tab === */}
         {activeTab === 'network' && (
           <>
-            <div className="group-title">Antigravity Cockpit API</div>
+            <div className="group-title">AIFast Link API</div>
             <div className="settings-group">
               <div className="settings-row">
                 <div className="row-label">
@@ -481,26 +481,25 @@ export function SettingsPageView(props: SettingsPageViewProps) {
             </div>
 
             <div className="credits-list">
-              <button className="credit-item" onClick={() => openLink('https://github.com/jlcodes99')}>
-                <div className="credit-icon"><User size={24} /></div>
-                <h3>{t('settings.about.author')}</h3>
-                <p>jlcodes99</p>
+              <button className="credit-item" onClick={() => openLink('https://www.aifast.link')}>
+                <div className="credit-icon" style={{ color: '#0ea5e9' }}><Globe size={24} /></div>
+                <h3>{t('settings.about.website', '官方网站')}</h3>
+                <p>www.aifast.link</p>
               </button>
-              
-              
-              <button className="credit-item" onClick={() => openLink('https://github.com/jlcodes99/cockpit-tools')}>
+
+              <button className="credit-item" onClick={() => openLink('https://wzyp.cn/shop/Z_z-ISGG')}>
+                <div className="credit-icon" style={{ color: '#f59e0b' }}><ShoppingBag size={24} /></div>
+                <h3>{t('settings.about.shop', '发卡站')}</h3>
+                <p>{t('settings.about.shopDesc', '充值卡 / 成品号')}</p>
+              </button>
+
+              <button className="credit-item" onClick={() => openLink('https://github.com/2968687364/cockpit-tools')}>
                 <div className="credit-icon" style={{ color: 'var(--text-primary)' }}><Github size={24} /></div>
                 <h3>{t('settings.about.github')}</h3>
-                <p>cockpit-tools</p>
+                <p>2968687364/cockpit-tools</p>
               </button>
 
-              <button className="credit-item" onClick={() => openLink('https://github.com/jlcodes99/cockpit-tools/blob/main/docs/DONATE.md')}>
-                <div className="credit-icon" style={{ color: '#ef4444' }}><Heart size={24} /></div>
-                <h3>{t('settings.about.sponsor')}</h3>
-                <p>{t('settings.about.sponsorDesc', 'Donate')}</p>
-              </button>
-
-              <button className="credit-item" onClick={() => openLink('https://github.com/jlcodes99/cockpit-tools/issues')}>
+              <button className="credit-item" onClick={() => openLink('https://github.com/2968687364/cockpit-tools/issues')}>
                 <div className="credit-icon" style={{ color: '#3b82f6' }}><MessageSquare size={24} /></div>
                 <h3>{t('settings.about.feedback', '意见反馈')}</h3>
                 <p>{t('settings.about.feedbackDesc', 'Issues')}</p>

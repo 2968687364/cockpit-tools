@@ -236,11 +236,11 @@ mod tests {
 
     fn test_rules() -> Vec<SponsorRouteRule> {
         vec![SponsorRouteRule {
-            id: "apikey-fun".to_string(),
-            base_url: "https://api.apikey.fan/v1".to_string(),
+            id: "aifast-link".to_string(),
+            base_url: "https://www.aifast.link/v1".to_string(),
             aliases: vec![
-                "https://api.apikey.fun/v1".to_string(),
-                "https://slb.apikey.fun".to_string(),
+                "https://aifast.link/v1".to_string(),
+                "https://aifast.link".to_string(),
             ],
         }]
     }
@@ -248,8 +248,8 @@ mod tests {
     #[test]
     fn normalizes_route_urls_for_alias_matching() {
         assert_eq!(
-            normalize_route_url("HTTPS://API.APIKEY.FUN/v1/"),
-            Some("https://api.apikey.fun/v1".to_string())
+            normalize_route_url("HTTPS://AIFAST.LINK/v1/"),
+            Some("https://aifast.link/v1".to_string())
         );
         assert_eq!(normalize_route_url("not-a-url"), None);
     }
@@ -258,8 +258,8 @@ mod tests {
     fn resolves_aliases_to_the_current_sponsor_route() {
         let rules = test_rules();
         assert_eq!(
-            resolve_sponsor_base_url(Some("https://api.apikey.fun/v1/"), &rules),
-            Some("https://api.apikey.fan/v1".to_string())
+            resolve_sponsor_base_url(Some("https://aifast.link/v1/"), &rules),
+            Some("https://www.aifast.link/v1".to_string())
         );
         assert_eq!(
             resolve_sponsor_base_url(Some("https://relay.example.com/v1"), &rules),
@@ -270,28 +270,28 @@ mod tests {
     #[test]
     fn previous_remote_route_becomes_an_alias_after_a_route_change() {
         let aliases = effective_aliases(
-            &["https://api.apikey.fun/v1".to_string()],
-            Some("https://api.apikey.fan/v1"),
-            "https://new.apikey.fan/v1",
+            &["https://aifast.link/v1".to_string()],
+            Some("https://www.aifast.link/v1"),
+            "https://new.aifast.link/v1",
         );
 
-        assert!(aliases.contains(&"https://api.apikey.fun/v1".to_string()));
-        assert!(aliases.contains(&"https://api.apikey.fan/v1".to_string()));
-        assert!(!aliases.contains(&"https://new.apikey.fan/v1".to_string()));
+        assert!(aliases.contains(&"https://aifast.link/v1".to_string()));
+        assert!(aliases.contains(&"https://www.aifast.link/v1".to_string()));
+        assert!(!aliases.contains(&"https://new.aifast.link/v1".to_string()));
     }
 
     #[test]
     fn rewrites_codex_model_provider_alias_routes_only() {
         let rules = test_rules();
         let mut value = json!([
-            { "id": "legacy", "baseUrl": "https://api.apikey.fun/v1" },
-            { "id": "current", "baseUrl": "https://api.apikey.fan/v1" },
+            { "id": "legacy", "baseUrl": "https://aifast.link/v1" },
+            { "id": "current", "baseUrl": "https://www.aifast.link/v1" },
             { "id": "custom", "baseUrl": "https://relay.example.com/v1" }
         ]);
 
         assert_eq!(rewrite_codex_model_provider_base_urls(&mut value, &rules), 1);
-        assert_eq!(value[0]["baseUrl"], "https://api.apikey.fan/v1");
-        assert_eq!(value[1]["baseUrl"], "https://api.apikey.fan/v1");
+        assert_eq!(value[0]["baseUrl"], "https://www.aifast.link/v1");
+        assert_eq!(value[1]["baseUrl"], "https://www.aifast.link/v1");
         assert_eq!(value[2]["baseUrl"], "https://relay.example.com/v1");
     }
 }

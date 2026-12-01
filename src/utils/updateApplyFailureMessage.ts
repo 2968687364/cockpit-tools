@@ -17,7 +17,7 @@ export function resolveUpdateApplyFailureMessage(
   if (isTranslocated) {
     return t(
       'update_notification.installFailedTranslocated',
-      '应用正在只读位置运行（macOS App Translocation），无法安装更新。请退出 Cockpit Tools，在访达中将其移动到“应用程序”文件夹，重新打开后再重试更新。',
+      '应用正在只读位置运行（macOS App Translocation），无法安装更新。请退出 AIFast Link，在访达中将其移动到“应用程序”文件夹，重新打开后再重试更新。',
     );
   }
   return t('update_notification.installFailed', '系统安装失败，请稍后重试或手动下载安装。');

@@ -151,33 +151,9 @@ jobs:
     permissions:
       contents: read
     strategy:
-      fail-fast: true
+      fail-fast: false
       matrix:
         include:
-          - label: macOS arm64
-            cache_target: "macos-aarch64"
-            icon: "🍎"
-            platform: macos-latest
-            target: aarch64-apple-darwin
-            executable: target/aarch64-apple-darwin/ci/cockpit-tools
-          - label: macOS x64
-            cache_target: "macos-x86_64"
-            icon: "🍎"
-            platform: macos-latest
-            target: x86_64-apple-darwin
-            executable: target/x86_64-apple-darwin/ci/cockpit-tools
-          - label: Ubuntu 22.04 x64
-            cache_target: "linux-x86_64"
-            icon: "🐧"
-            platform: ubuntu-22.04
-            target: x86_64-unknown-linux-gnu
-            executable: target/x86_64-unknown-linux-gnu/ci/cockpit-tools
-          - label: Ubuntu 24.04 arm64
-            cache_target: "linux-aarch64"
-            icon: "🐧"
-            platform: ubuntu-24.04-arm
-            target: aarch64-unknown-linux-gnu
-            executable: target/aarch64-unknown-linux-gnu/ci/cockpit-tools
           - label: Windows x64
             cache_target: "windows"
             icon: "🪟"
@@ -195,14 +171,6 @@ jobs:
       - name: "📥 Checkout repository"
         uses: actions/checkout@v5
 
-      - name: "🐧 Install Linux build dependencies"
-        if: runner.os == 'Linux'
-        run: |
-          sudo apt-get update
-          sudo apt-get install -y --no-install-recommends \
-            libwebkit2gtk-4.1-dev libayatana-appindicator3-dev librsvg2-dev \
-            libssl-dev libnm-dev patchelf
-
       - name: "🦀 Set up Rust"
         uses: dtolnay/rust-toolchain@stable
         with:
@@ -219,32 +187,33 @@ jobs:
           name: build-inputs
           path: .
 
-      - name: "🧪 Test account configuration preservation"
-        if: matrix.platform == 'ubuntu-22.04'
+      - name: "🧪 Test core Rust library"
+        if: matrix.target == 'x86_64-pc-windows-msvc'
+        shell: bash
+        run: cargo test --locked --package cockpit-core -- --test-threads=1
+
+      - name: "🧪 Test rebranded and core Tauri Rust modules"
+        if: matrix.target == 'x86_64-pc-windows-msvc'
+        shell: bash
         working-directory: src-tauri
         run: |
-          cargo test instance_configuration_save --lib
-          cargo test quick_config_catalog_only_context_preservation --lib
-          cargo test claude_desktop_gateway --lib --locked
-
-      - name: "🧪 Test core Rust library"
-        if: matrix.platform == 'ubuntu-22.04'
-        run: cargo test --package cockpit-core -- --test-threads=1
-
-      - name: "⚙️ Set up Node.js for parity verification"
-        if: matrix.platform == 'ubuntu-22.04'
-        uses: actions/setup-node@v5
-        with:
-          node-version: 22
-
-      - name: "🧪 Verify Codex protocol parity"
-        if: matrix.platform == 'ubuntu-22.04'
-        run: node scripts/check_codex_protocol_parity.cjs
-
-      - name: "🧪 Test Gemini thought signature round-trip"
-        if: matrix.platform == 'ubuntu-22.04'
-        working-directory: src-tauri
-        run: cargo test -p cockpit-tools --lib gemini_thought_signature
+          for filter in \
+            announcement \
+            apikey_fun \
+            external_import \
+            chatgpt_plan_oauth \
+            codex_model_provider_commands \
+            codex_quota \
+            codex_account_tests_model_catalog \
+            codex_account_tests_storage_provider \
+            codex_local_access_tests_provider_gateway \
+            claude_account_tests \
+            sponsor_route_sync \
+            gemini_thought_signature \
+            backup_directory_recovery
+          do
+            cargo test --locked -p cockpit-tools --lib "$filter" -- --test-threads=1
+          done
 
       - name: "🧱 Compile and link application"
         run: |

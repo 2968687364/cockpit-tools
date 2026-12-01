@@ -5,10 +5,10 @@ const path = require('node:path');
 const crypto = require('node:crypto');
 const { spawnSync } = require('node:child_process');
 
-const DEFAULT_REPO = 'jlcodes99/cockpit-tools';
+const DEFAULT_REPO = '2968687364/cockpit-tools';
 const DEFAULT_CASK_PATH = 'Casks/cockpit-tools.rb';
 const DEFAULT_TARGET = 'universal-apple-darwin';
-const DEFAULT_RELEASE_ASSET_PREFIX = 'Cockpit.Tools';
+const DEFAULT_RELEASE_ASSET_PREFIX = 'AIFast.Link';
 
 function printHelp() {
   console.log('Usage: node scripts/release/publish_github_release_and_cask.cjs [options]');
@@ -18,13 +18,13 @@ function printHelp() {
   console.log('Options:');
   console.log('  --skip-build            Skip Tauri universal build step');
   console.log('  --skip-gh               Skip GitHub Release create/upload step');
-  console.log('  --skip-cask             Skip cask file update step');
+  console.log('  --skip-cask             Skip cask file update step (default: true)');
   console.log('  --dry-run               Print planned actions without writing/uploading');
   console.log('  --draft                 Create release as draft when release does not exist');
   console.log('  --generate-notes        Use GitHub generated release notes when creating release');
   console.log('  --notes-file <path>     Pass release notes file to gh release create');
   console.log('  --tag <tag>             Override release tag (default: v<package.json.version>)');
-  console.log('  --repo <owner/repo>     GitHub repo for release (default: jlcodes99/cockpit-tools)');
+  console.log('  --repo <owner/repo>     GitHub repo for release (default: 2968687364/cockpit-tools)');
   console.log('  --cask <path>           Homebrew cask file path (default: Casks/cockpit-tools.rb)');
   console.log('  --asset-path <path>     Use an existing universal .dmg instead of default output path');
   console.log('  -h, --help              Show this help');
@@ -34,7 +34,7 @@ function parseArgs(rawArgs) {
   const options = {
     skipBuild: false,
     skipGh: false,
-    skipCask: false,
+    skipCask: true,
     dryRun: false,
     draft: false,
     generateNotes: false,

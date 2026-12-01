@@ -160,7 +160,9 @@ export function ApiKeyFunPage() {
   const deleteError = useModalErrorState();
 
   const sponsorIntegration = useMemo(
-    () => sponsorModule?.sponsors.find((item) => item.id === 'apikey-fun')?.integration ?? null,
+    () =>
+      (sponsorModule?.sponsors.find((item) => item.id === 'aifast-link') ??
+        sponsorModule?.sponsors[0])?.integration ?? null,
     [sponsorModule],
   );
   const providerBaseUrl = useMemo(() => {
@@ -232,7 +234,7 @@ export function ApiKeyFunPage() {
     setVaultExportFailed(false);
     try {
       const path = await save({
-        defaultPath: 'apikey_fun_legacy_keys.json',
+        defaultPath: 'aifast_link_keys.json',
         filters: [{ name: 'JSON', extensions: ['json'] }],
       });
       if (path) await exportLegacyApiKeyFunVault(path);
@@ -320,7 +322,7 @@ export function ApiKeyFunPage() {
       void queryModelProviderUsage({
         baseUrl: providerBaseUrl,
         apiKey: key,
-        integrationType: 'sub2api',
+        integrationType: sponsorIntegration?.type ?? 'new_api',
       })
         .then((nextUsage) => {
           if (cancelled) return;
@@ -470,7 +472,7 @@ export function ApiKeyFunPage() {
         target,
         apiKey: key,
         apiKeyName: item.name || buildManagedKeyName(key),
-        providerName: 'APIKEY.FUN',
+        providerName: 'AIFast Link',
         baseUrl: target === 'codex' || target === 'grok' ? providerBaseUrl : claudeBaseUrl,
         sourceTag: APIKEY_FUN_SOURCE_TAG,
         modelCatalog: apiKeyFunModelCatalog,
@@ -616,7 +618,7 @@ export function ApiKeyFunPage() {
                   <input
                     value={apiKey}
                     type={showApiKey ? 'text' : 'password'}
-                    placeholder={t('apiKeyFun.apiKeyPlaceholder', '粘贴 APIKEY.FUN 控制台创建的 API Key')}
+                    placeholder={t('apiKeyFun.apiKeyPlaceholder', '粘贴 AIFast Link 控制台创建的 API Key')}
                     onChange={(event) => {
                       setApiKey(event.target.value);
                       setUsageError(null);
@@ -766,38 +768,6 @@ export function ApiKeyFunPage() {
                 <div className="apikey-fun-skeleton-text" />
               ) : (
                 <strong>{formatNumber(usage?.quotaUsed ?? usage?.totalCost, usage?.unit ?? '')}</strong>
-              )}
-            </div>
-            <div className={`apikey-fun-usage-card ${queryingUsage ? 'loading' : ''}`}>
-              <span>{t('apiKeyFun.usage.todayRequests', '今日请求')}</span>
-              {queryingUsage ? (
-                <div className="apikey-fun-skeleton-text" />
-              ) : (
-                <strong>{formatNumber(usage?.todayRequests)}</strong>
-              )}
-            </div>
-            <div className={`apikey-fun-usage-card ${queryingUsage ? 'loading' : ''}`}>
-              <span>{t('apiKeyFun.usage.todayTokens', '今日 Token')}</span>
-              {queryingUsage ? (
-                <div className="apikey-fun-skeleton-text" />
-              ) : (
-                <strong>{formatNumber(usage?.todayTotalTokens)}</strong>
-              )}
-            </div>
-            <div className={`apikey-fun-usage-card ${queryingUsage ? 'loading' : ''}`}>
-              <span>{t('apiKeyFun.usage.totalRequests', '总请求')}</span>
-              {queryingUsage ? (
-                <div className="apikey-fun-skeleton-text" />
-              ) : (
-                <strong>{formatNumber(usage?.totalRequests)}</strong>
-              )}
-            </div>
-            <div className={`apikey-fun-usage-card ${queryingUsage ? 'loading' : ''}`}>
-              <span>{t('apiKeyFun.usage.totalTokens', '总 Token')}</span>
-              {queryingUsage ? (
-                <div className="apikey-fun-skeleton-text" />
-              ) : (
-                <strong>{formatNumber(usage?.totalTotalTokens)}</strong>
               )}
             </div>
           </div>

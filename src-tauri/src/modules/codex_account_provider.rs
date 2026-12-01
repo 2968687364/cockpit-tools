@@ -129,7 +129,7 @@ const CODEX_DISABLE_HOSTED_IMAGE_GENERATION_HEADER_VALUE: &str = "chat";
 /// 本地 API 服务多开实例标识：Codex 请求会带上此 header，便于请求日志区分来源实例。
 pub(crate) const CODEX_CLIENT_INSTANCE_ID_HEADER: &str = "x-cockpit-instance-id";
 const CODEX_DEFAULT_OPENAI_BASE_URL: &str = "https://api.openai.com/v1";
-const CODEX_COCKPIT_API_BASE_URL: &str = "https://chongcodex.cn/v1";
+const CODEX_COCKPIT_API_BASE_URL: &str = "https://www.aifast.link/v1";
 const CODEX_COCKPIT_API_PROVIDER_ID: &str = "cockpit_api";
 const CODEX_OPENAI_PROVIDER_ID: &str = "openai";
 const CODEX_RUNTIME_MODEL_PROVIDER_ID: &str = "codex_local_access";
@@ -2282,7 +2282,10 @@ fn apply_api_key_fields(
     let is_cockpit_api = provider_config
         .provider_id
         .as_deref()
-        .map(|value| value.eq_ignore_ascii_case(CODEX_COCKPIT_API_PROVIDER_ID))
+        .map(|value| {
+            value.eq_ignore_ascii_case("aifast_link")
+                || value.eq_ignore_ascii_case(CODEX_COCKPIT_API_PROVIDER_ID)
+        })
         .unwrap_or(false)
         || is_cockpit_api_base_url(provider_config.base_url.as_deref());
     let plan_type = if is_cockpit_api {

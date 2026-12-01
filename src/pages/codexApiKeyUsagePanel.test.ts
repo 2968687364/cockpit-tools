@@ -156,11 +156,11 @@ test('failed relay quota query shows an error instead of a blank panel', () => {
   }
   assert.ok(renderToStaticMarkup(createElement(Panel)).includes('配额查询失败'));
 });
-test('APIKEY.FUN Anthropic account renders returned usage', () => {
+test('AIFast Link Anthropic account renders returned usage', () => {
   function Panel() {
     const formatting = useCodexApiKeyUsageFormatting(t, String);
     return renderCodexApiKeyUsagePanel({
-      account: { ...account, api_base_url: 'https://api.apikey.fan', api_wire_api: 'anthropic' },
+      account: { ...account, api_base_url: 'https://www.aifast.link', api_wire_api: 'anthropic' },
       provider: null, usageState: { loading: false, summary: { mode: 'sub2api', remaining: 80, todayRequests: 7, modelStatsCount: 0, latencyMs: 0 } }, t, ...formatting,
     });
   }

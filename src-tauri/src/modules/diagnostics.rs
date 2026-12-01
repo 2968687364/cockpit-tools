@@ -12,7 +12,7 @@ use uuid::Uuid;
 
 use crate::modules::{config, logger};
 
-const SENTRY_CLIENT: &str = "cockpit-tools/1.0";
+const SENTRY_CLIENT: &str = "aifast-link/1.0";
 const PROFILE_ENV: &str = "COCKPIT_TOOLS_PROFILE";
 const FRONTEND_READY_TIMEOUT_MS: u64 = 15_000;
 const SAME_EVENT_THROTTLE_MS: u128 = 60_000;
@@ -345,7 +345,7 @@ fn build_sentry_event(
     contexts.insert(
         "runtime".to_string(),
         json!({
-            "appName": "Cockpit Tools",
+            "appName": "AIFast Link",
             "appVersion": env!("CARGO_PKG_VERSION"),
             "profile": profile_name(),
             "os": std::env::consts::OS,
@@ -366,7 +366,7 @@ fn build_sentry_event(
         "timestamp": Utc::now().to_rfc3339(),
         "platform": "rust",
         "level": level,
-        "release": format!("cockpit-tools@{}", env!("CARGO_PKG_VERSION")),
+        "release": format!("aifast-link@{}", env!("CARGO_PKG_VERSION")),
         "environment": if cfg!(debug_assertions) { "development" } else { "production" },
         "message": message,
         "tags": tags,

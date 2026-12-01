@@ -23,11 +23,7 @@ Var ShortcutRepairRequired
   ${EndIf}
 
   ${If} $UpdateMode != 1
-    ; Historical / alternate display names that may have left shortcuts behind
-    Delete "$DESKTOP\Antigravity Cockpit Tools.lnk"
-    Delete "$DESKTOP\Antigravity Cockpit.lnk"
-    Delete "$SMPROGRAMS\Antigravity Cockpit Tools.lnk"
-    Delete "$SMPROGRAMS\Antigravity Cockpit.lnk"
+    ; Current product shortcut is managed by Tauri (${PRODUCTNAME}.lnk)
   ${EndIf}
 !macroend
 

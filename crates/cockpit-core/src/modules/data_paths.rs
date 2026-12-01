@@ -7,10 +7,10 @@ use std::path::{Path, PathBuf};
 use std::sync::{LazyLock, Mutex, OnceLock};
 use std::time::Duration;
 
-pub const DATA_DIR: &str = ".cockpit_tools";
-pub const DEV_DATA_DIR: &str = ".cockpit_tools_dev";
-const LEGACY_DATA_DIR: &str = ".antigravity_cockpit";
-const LEGACY_DEV_DATA_DIR: &str = ".antigravity_cockpit_dev";
+pub const DATA_DIR: &str = ".aifastlink";
+pub const DEV_DATA_DIR: &str = ".aifastlink_dev";
+const LEGACY_DATA_DIR: &str = ".aifastlink_legacy";
+const LEGACY_DEV_DATA_DIR: &str = ".aifastlink_dev_legacy";
 static DATA_ROOT: OnceLock<PathBuf> = OnceLock::new();
 static DEV_ROOT: OnceLock<PathBuf> = OnceLock::new();
 static DATA_ROOT_PREFERENCE: OnceLock<Result<Option<PathBuf>, String>> = OnceLock::new();
@@ -36,9 +36,9 @@ pub fn environment_data_dir() -> Option<PathBuf> {
 
 fn data_dir_preference_path(home: &Path, dev: bool) -> PathBuf {
     home.join(if dev {
-        ".cockpit_tools_dev-data-root.json"
+        ".aifastlink_dev-data-root.json"
     } else {
-        ".cockpit_tools-data-root.json"
+        ".aifastlink-data-root.json"
     })
 }
 
